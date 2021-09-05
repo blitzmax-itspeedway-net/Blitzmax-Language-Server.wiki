@@ -20,5 +20,4 @@ For example: To enable 'keywords', you need to edit your bls.config and add the 
 
 **RULE** | **OPTIONS** | **DESCRIPTION**
 -------- | ----------- | ---------------
-keywords | 0 = OFF | 
-| 1 = CamelCase (Default)<br> 2 = Titlecase |
+keywords | 0 = OFF<br> 1 = CamelCase (Default)<br> 2 = Titlecase |
