@@ -19,5 +19,6 @@ For example: To enable 'keywords', you need to edit your bls.config and add the 
 ## Grammar Rules
 
 **RULE** | **OPTIONS** | **DESCRIPTION**
-keywords | 0 (default) OFF | 
-| 1 = Titlecase |
+-------- | ----------- | ---------------
+keywords | 0 = OFF | 
+| 1 = CamelCase (Default)<br> 2 = Titlecase |
