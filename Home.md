@@ -1,4 +1,7 @@
 Welcome to the Blitzmax-Language-Server wiki!
+ 
+* Features
+* [Linting Rules]
 
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
