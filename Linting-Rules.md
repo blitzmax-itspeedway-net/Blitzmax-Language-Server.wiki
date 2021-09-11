@@ -20,8 +20,8 @@ For example: To enable 'keywords', you need to edit your bls.config and add the 
 
 **RULE** | **OPTIONS** | **STATE** | **DESCRIPTION**
 -------- | ----------- | --------- | ---------------
-keywords | 0 = OFF<br> 1 = CamelCase (Default)<br> 2 = Titlecase | [ ] |
-endblocks | 0 = OFF (Default)<br> 1 = With Space<br> 2 = Without Space | [ ] | 
+keywords | 0 = OFF<br> 1 = CamelCase (Default)<br> 2 = Titlecase | [ ] | Changes the case of all BlitzMax Keywords (Function, Type, etc.) 
+endblock-spaces | 0 = OFF (Default)<br> 1 = With Space<br> 2 = Without Space | [ ] | Adds or removes a space between all end-block statements for consistency.
 
 ## Notes
 Notes for additional rules that have not been fully realised or designed:
