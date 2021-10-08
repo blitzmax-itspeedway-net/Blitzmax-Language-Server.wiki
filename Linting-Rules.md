@@ -178,3 +178,9 @@ Local X:VEC =New VEC.create()
 
 procedural-braces
 - print "String" is legal, but you should be able to choose to have print( "string" ) 
+
+type-tag-shortcuts
+- Allow the shortcuts %, # ! and $ when defining variables:
+- 0 = Allow them (DEFAULT)
+- 1 = Force them (Replace "int" with "%" for example)
+- 2 = Deny them ( Replace "%" with "int" for example )
