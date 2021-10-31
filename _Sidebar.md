@@ -1,5 +1,6 @@
 # BlitzMax Language Server
 
-* [Features](Home)
+* [Installation](Home)
+* [[Features]]
 * [[Linting Rules]]
 * [[Command Line Arguments]]
