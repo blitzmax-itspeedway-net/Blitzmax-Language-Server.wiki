@@ -1,6 +1,6 @@
 Welcome to the Blitzmax-Language-Server wiki!
 
-[[Features]]
+[INSTALLATION](Home) | [FEATURES](Features)
 
 The language server is currently unavailable to download as a package while in development, but if you want to have a sneak-peek at what is going on; then you could try compiling it yourself.
 
