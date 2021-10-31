@@ -1,0 +1,2 @@
+# BlitzMax Language Server
+
