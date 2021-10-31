@@ -13,7 +13,7 @@ Signature Help | :x: | :x: | :x:
 Definition Provider | :warning: | :x: | :x: | :warning: Testing only
 References Provider | :x: | :x: | :x:
 Document Highlight Provider | :x: | :x: | :x:
-Document Symbol Provider | :heavy_check_mark: | :construction: | :x: | :construction_worker: Type & Function Only
+Document Symbol Provider | :heavy_check_mark: |:warning:Experimental<br>-x:docsym | :x: | :construction_worker: Type & Function Only
 Workspace Symbol Provider | :x: | :x: | :x:
 Code Action Provider | :x: | :x: | :x:
 Codelens Provider | :x: | :x: | :x:
