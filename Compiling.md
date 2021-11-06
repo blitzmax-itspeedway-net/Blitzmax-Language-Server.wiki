@@ -1,7 +1,7 @@
 # Compiling the source code
 
 ## Dependencies
-* [BlitzMax-NG](https://blitzmax.org/downloads/)
+* [BlitzMax NG](https://blitzmax.org/downloads/)
 * [bmx.lexer](https://github.com/blitzmax-itspeedway-net/lexer.mod)
 * [bmx.parser](https://github.com/blitzmax-itspeedway-net/parser.mod)
 * [bmx.json](https://github.com/blitzmax-itspeedway-net/json.mod)
