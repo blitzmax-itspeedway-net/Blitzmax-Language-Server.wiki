@@ -14,7 +14,7 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 ```
    "blitzmax.lsp.path": "./bin/bls",
    "blitzmax.lsp.args": [
-    "-x:AST", "-x:DOCSYM"
+    "-x:ast", "-x:docsym"
     ],
 ```
 (Don't forget to make sure all the comma's line up)
@@ -23,5 +23,5 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 
 | *ARG* | *STATE* | *PURPOSE* |
 | ----- | :-: | --------
-| -x:AST  | :warning: Experimental | Displays AST instead of Document Symbols in Outline
-| -x:DOCSYM  | :warning: Experimental | Displays Document Symbols in Outline
+| -x:ast  | :warning: Experimental | Displays AST instead of Document Symbols in Outline
+| -x:docsym  | :warning: Experimental | Displays Document Symbols in Outline
