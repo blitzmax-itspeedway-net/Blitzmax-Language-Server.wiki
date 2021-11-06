@@ -1,3 +1,23 @@
+# Feature Requests
+0. Auto-Complete
+(Functions, Methods, Globals, Consts... Locals? and Enums etc).
+2. Signature help
+3. Go to definition
+4. Go to references
+5. Workspace-wide rename of a symbol
+6. Document Symbols
+   1. :warning: Currently an experimental feature
+7. Linting (Need to start creating a list of requirements)
+8. Hover
+9. Find References
+10. Document reformatting 
+
+**Notes**
+* The Outliner (Document Symbols) doesn't work so well in the base extension, so that's something I'd like to see properly updated at some point as well
+  - :warning:Experimental
+* A "formater" that supports "on type" so that it capitalises, at least, function names correctly as you type
+* Code diagnostics and "quick fixes" (when using TypeScript just write any function and the LSP goes "I don't know this function, but I found it in <other file.source>, do you want me to import it?" It even looks for functions from "modules)
+
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
 
