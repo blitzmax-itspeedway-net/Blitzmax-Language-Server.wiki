@@ -23,5 +23,6 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 
 | *ARG* | *STATE* | *PURPOSE* |
 | ----- | :-: | --------
-| -x:ast  | :warning: Experimental | Displays AST instead of Document Symbols in Outline
-| -x:docsym  | :warning: Experimental | Displays Document Symbols in Outline
+| -x:ast  | :warning:<br>Experimental | Displays AST instead of Document Symbols in Outline
+| -x:docsym  | :warning:<br>Experimental | Displays Document Symbols in Outline
+| -x:diag  | :warning:<br>Experimental | Provides diagnostics information
