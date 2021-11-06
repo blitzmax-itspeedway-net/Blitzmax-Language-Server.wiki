@@ -1,6 +1,7 @@
 # BlitzMax Language Server
 
 * [Installation](Home)
+* [Compiling the source](Compiling)
 * [[Features]]
 * [[Linting Rules]]
 * [[Command Line Arguments]]
