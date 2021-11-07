@@ -25,27 +25,29 @@
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
 
-*FEATURE* | *ENABLED* | *BASIC* | *ADVANCED* | *NOTES*
---------- | :-: | :-: | :-: | -------
-Lexer | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
-Parser | :heavy_check_mark: | :heavy_check_mark: | :warning: | :warning: Some BlitzMax Syntax is not fully supported
-Diagnostics | :heavy_check_mark: | :warning:Experimental<br>-x:diag | :x: | :information_source: In Progress
-Code Completion Provider | :x: | :x: | :x: | Minor Testing Complete
-Resolve Provider | :x: | :x: | :x:
-Hovers | :x: | :x: | :x:
-Signature Help | :x: | :x: | :x:
-Definition Provider | :x: | :x: | :x: | Minor Testing Complete
-References Provider | :x: | :x: | :x:
-Document Highlight Provider | :x: | :x: | :x:
-Document Symbol Provider | :heavy_check_mark: | :warning:<br>Experimental<br>-x:docsym<br>-x:ast | :x: | :information_source: Type & Function Only
-Workspace Symbol Provider | :x: | :x: | :x:
-Code Action Provider | :x: | :x: | :x:
-Codelens Provider | :x: | :x: | :x:
-Color Provider | :x: | :x: | :x:
-Document Formatting Provider | :x: | :x: | :x:
-Document Range Formatting Provider | :x: | :x: | :x:
-Document On-Type Formatting Provider | :x: | :x: | :x:
-Rename Provider | :x: | :x: | :x:
+Features that are experimental have been listed with the argument that enables them.
+
+*FEATURE* | *STATE* | *DETAIL*
+--------- | :-: | ------- 
+Lexer | :heavy_check_mark: | 
+Parser | :warning: | :information_source: Some BlitzMax Syntax is not fully supported
+Diagnostics | :warning:<br>-x:diag | :information_source: Experimental
+Code Completion Provider | :x: | :information_source: Minor Testing Complete
+Resolve Provider | :x: | 
+Hovers | :x: | 
+Signature Help | :x: |
+Definition Provider | :x: | :information_source: Minor Testing Complete
+References Provider | :x: | 
+Document Highlight Provider | :x: |
+Document Symbol Provider | :warning:<br>-x:docsym<br>-x:ast | :information_source: Experimental<br>:information_source: Type & Function Only
+Workspace Symbol Provider | :x: |
+Code Action Provider | :x: |
+Codelens Provider | :x: |
+Color Provider | :x: |
+Document Formatting Provider | :x: | 
+Document Range Formatting Provider | :x: | 
+Document On-Type Formatting Provider | :x: |
+Rename Provider | :x: |
 
 
 
