@@ -30,11 +30,11 @@ https://code.visualstudio.com/api/language-extensions/programmatic-language-feat
 Lexer | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Parser | :heavy_check_mark: | :heavy_check_mark: | :warning: | :warning: Some BlitzMax Syntax is not fully supported
 Diagnostics | :heavy_check_mark: | :warning:Experimental<br>-x:diag | :x: | :information_source: In Progress
-Code Completion Provider | :warning: | :x: | :x: | :warning: Testing with "Scaremonger" and "BlitzMax"
+Code Completion Provider | :x: | :x: | :x: | Minor Testing Complete
 Resolve Provider | :x: | :x: | :x:
 Hovers | :x: | :x: | :x:
 Signature Help | :x: | :x: | :x:
-Definition Provider | :warning: | :x: | :x: | :warning: Testing only
+Definition Provider | :x: | :x: | :x: | Minor Testing Complete
 References Provider | :x: | :x: | :x:
 Document Highlight Provider | :x: | :x: | :x:
 Document Symbol Provider | :heavy_check_mark: | :warning:<br>Experimental<br>-x:docsym<br>-x:ast | :x: | :information_source: Type & Function Only
