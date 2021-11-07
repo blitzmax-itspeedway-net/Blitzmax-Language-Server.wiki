@@ -5,3 +5,4 @@
 * [[Features]]
 * [[Linting Rules]]
 * [[Command Line Arguments]]
+* [[Configuration]]
