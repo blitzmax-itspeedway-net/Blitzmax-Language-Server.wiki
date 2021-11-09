@@ -1,5 +1,3 @@
-# Command Line Arguments
-
 Currently there are no options apart from LAB options to test features under development
 
 ## Adding Command Line Arguments
