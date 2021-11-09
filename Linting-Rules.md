@@ -6,7 +6,7 @@
 
 Rules are broken down into sections and defined by name. 
 
-Currently they are all disabled by default you can only enable them in your local configuration file.
+Currently they are all disabled by default you can only enable them in your local [configuration file](Configuration).
 
 For example: To enable 'keywords', you need to edit your bls.config and add the following:
 ```
