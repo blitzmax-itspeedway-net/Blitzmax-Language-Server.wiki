@@ -1,5 +1,3 @@
-Currently there are no options apart from LAB options to test features under development
-
 ## Adding Command Line Arguments
 * From main menu, select File | Preferences > Settings
 * Select "User" tab
@@ -17,7 +15,16 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 ```
 (Don't forget to make sure all the comma's line up)
 
-## Labs
+## Settings
+
+| *ARG* | *STATE* | *PURPOSE* |
+| ----- | :-: | --------
+| +ast  | :warning:<br>Experimental | Displays AST instead of Document Symbols in Outline
+| +eol  | :warning:<br>Experimental | Displays EOL nodes in the AST (disabled by default)
+
+## Experimental Features
+
+**These features are being tested and may contain bugs or be incomplete.**
 
 | *ARG* | *STATE* | *PURPOSE* |
 | ----- | :-: | --------
