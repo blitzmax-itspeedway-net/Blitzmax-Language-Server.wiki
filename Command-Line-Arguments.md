@@ -15,6 +15,9 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 ```
 (Don't forget to make sure all the comma's line up)
 
+**PLEASE NOTE**  
+You must close your workspace and re-open it again to re-launch the Language server with new command line arguments.
+
 ## Settings
 
 | *ARG* | *STATE* | *PURPOSE* |
@@ -28,6 +31,4 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
-| -x:ast  | :warning:<br>Experimental | Displays AST instead of Document Symbols in Outline
-| -x:docsym  | :warning:<br>Experimental | Displays Document Symbols in Outline
 | -x:diag  | :warning:<br>Experimental | Provides diagnostics information
