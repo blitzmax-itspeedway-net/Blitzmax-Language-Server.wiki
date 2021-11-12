@@ -16,19 +16,19 @@ Edit your bls.config and add the sections and options as a JSON formatted string
 
 ## Configuration options
 
-**ast section**
+**"overview" section**
 
-**SETTING** | **ARGUMENT** | **DEFAULT** | **DETAIL**
------------ | ------------ | ----------- | ----------
-ast\|show | +/-ast | false | set to "true" to enable AST
-ast\|eol | +/-eol | false | set to "true" to show EOL node in AST
+**OPTION** | **DEFAULT** | **DETAIL**
+:-: | :-: | ----------
+ast | false | set to "true" to enable AST (-ast)
+eol | false | set to "true" to show EOL node in AST (-eol)
 
-**Linting section**
+**"linter" section**
 
 These settings should be located within the "linter" section of your bls.conf file.
 
 :warning: **NONE OF THESE OPTIONS ARE CURRENTLY OPERATIONAL**
 
-**SETTING** | **ARGUMENT** | **DEFAULT** | **DETAIL**
------------ | ------------ | ----------- | ----------
+**OPTION** | **DEFAULT** | **DETAIL**
+:-: | :-: | ----------
 n/a |
