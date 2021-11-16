@@ -22,8 +22,8 @@ You must close your workspace and re-open it again to re-launch the Language ser
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
-| -ast  | :warning:<br>Experimental | Displays AST instead of Document Symbols in Outline
-| -eol  | :warning:<br>Experimental | Displays EOL nodes in the AST (disabled by default)
+| -ast  | :heavy_check_mark: | Displays AST instead of Document Symbols in Outline<br>:warning: Some nodes incomplete
+| -eol  | :heavy_check_mark: | Displays EOL nodes in the AST (disabled by default)
 
 ## Experimental Features
 
