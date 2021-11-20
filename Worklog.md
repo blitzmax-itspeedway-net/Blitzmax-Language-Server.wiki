@@ -4,7 +4,10 @@ If you want to talk more about the content of the logs, please head over to the 
 
 ### Currently working on:
 - Created TTestTask
-- :question: Added unique TestTask to queue after onchange, but until diagnostics is a task, I cannot test this because it currently runs evry onchange instead of as a unique task.
+  - :question: Added unique TestTask to queue after onchange, but until diagnostics is a task, I cannot test this because it currently runs every onchange instead of as a unique task.
+  - Commented out Document thread support - MUST ADD THIS AS A TASK NOW!
+  - TESTING: Proved Task Priority and Unique tasks are working as expected.
+
 - Tested folder scanning options and selected fastest one.
 - Implementing workspace scanner in **test-workspace-scan.bmx** and **TWorkspaceScanTask.bmx**
 
