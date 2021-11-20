@@ -34,7 +34,7 @@ If you want to talk more about the content of the logs, please head over to the 
 
 ### Add workspace symbols
 - HOW:
-  - Create workspace cache folder ".bls-cache"
+  - Create workspace cache folder ".bls-cache" :heavy_check_mark: 
   - Create workspace cache file ".bls-cache/workspace.cache" (SQlite)
   - On workspace open/add etc: Create TASK to scan all files in the folder
   - Add/update files in cache
