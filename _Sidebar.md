@@ -6,3 +6,4 @@
 * [[Linting Rules]]
 * [[Command Line Arguments]]
 * [[Configuration]]
+* [[Worklog]]
