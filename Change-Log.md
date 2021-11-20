@@ -6,4 +6,5 @@
 * Workspace creates workspace cache folder (.bls-cache)
 * Published To Github
 * Changed TTask.execute() to abstract
+* Fixed bug in TClient.popTaskQueue() that returned an Empty TTask instead of null when queue is empty!
 
