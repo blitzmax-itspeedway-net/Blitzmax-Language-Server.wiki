@@ -15,9 +15,9 @@ If you want to talk more about the content of the logs, please head over to the 
 - HOW: 
   - Update queue to insert based on priority :heavy_check_mark: 
   - Update queue to support unique messages :heavy_check_mark: 
-  - Create a test TASK type
-  - Add it as a unique/low after every onChange event
-  - Check logs that it only runs once afetr all the onchange events
+  - Create a test TASK type :heavy_check_mark:
+  - Add it as a unique/low after every onChange event :heavy_check_mark:
+  - Check logs that it only runs once after all the onchange events :heavy_check_mark:
 
 ### Add support for Progress bar
 - 17/11/21
