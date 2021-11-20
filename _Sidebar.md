@@ -7,3 +7,4 @@
 * [[Command Line Arguments]]
 * [[Configuration]]
 * [[Worklog]]
+* [[Chang Log]]
