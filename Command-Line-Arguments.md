@@ -10,25 +10,31 @@ Within the settings file, locate the key "blitzmax.lsp.path" and add a new key b
 ```
    "blitzmax.lsp.path": "./bin/bls",
    "blitzmax.lsp.args": [
-    "-x:ast", "-x:docsym"
+    "-o:ast", "-o:eol"
     ],
 ```
 (Don't forget to make sure all the comma's line up)
 
-**PLEASE NOTE**  
-You must close your workspace and re-open it again to re-launch the Language server with new command line arguments.
+Settings can also be combined. The above example can also be configured like this:
+```
+   "blitzmax.lsp.args": [
+    "-o:ast,eol"
+    ],
+```
 
 ## Settings
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
-| -ast  | :heavy_check_mark: | Displays AST instead of Document Symbols in Outline<br>:warning: Some nodes incomplete
-| -eol  | :heavy_check_mark: | Displays EOL nodes in the AST (disabled by default)
+| -o:ast | :heavy_check_mark: | Displays AST instead of Document Symbols in Outline<br>:warning: Some nodes incomplete
+| -o:eol  | :heavy_check_mark: | Displays EOL nodes in the AST (disabled by default)
+| -o:notype | :warning:<br>Experimental | Do not display the node type in Outline.
 
 ## Experimental Features
-
 **These features are being tested and may contain bugs or be incomplete.**
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
+| -ast  | :information_source: | DEPRECIATED - Please use _**-o:ast**_
+| -eol  | :information_source: | DEPRECIATED - Please use _**-o:eol**_
 | -x:diag  | :warning:<br>Experimental | Provides diagnostics information
