@@ -13,6 +13,8 @@ If you want to talk more about the content of the logs, please head over to the 
 ### Add support for Progress bar
 - 17/11/21
   - :question: Added dummy progress bar during initialise but it does nothing!
+- 21/11/21
+  - Commented out the test progress bar until I have more info.
 		
 ### Add support for outline|noprefix (noname) to Outline
 - 20/11/21:
