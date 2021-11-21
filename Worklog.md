@@ -9,6 +9,7 @@ If you want to talk more about the content of the logs, please head over to the 
   - PROVED: Proved Task Priority and Unique tasks are working as expected.
   - Added TDiagnosticTask.bmx containing TDiagnosticTask
   - TESTING: TDiagnosticTask
+  - Created Workspace Scanner
 
 - Tested folder scanning options and selected fastest one.
 - Implementing workspace scanner in **test-workspace-scan.bmx** and **TWorkspaceScanTask.bmx**
