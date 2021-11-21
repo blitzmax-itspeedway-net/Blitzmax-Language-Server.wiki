@@ -1,3 +1,10 @@
+**22/11/21**
+* Added TTask.post() which calls client.pushTaskQueue()
+* Added TTextDocument.isOpen:int to identify if a document is open in the client or not
+* added TTextDocument.new( uri ) to create a non-open document stub
+* Removed optional parameters from TTextDocument.new( uri, content, version )
+* included TWorkspaceScanTask.bmx
+  - Scans the workspace adding all documents
 
 **21/11/21**
 * Created Worklog and Change log pages on Wiki
