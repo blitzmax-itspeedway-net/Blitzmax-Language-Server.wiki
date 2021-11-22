@@ -10,9 +10,21 @@ If you want to talk more about the content of the logs, please head over to the 
   - Added TDiagnosticTask.bmx containing TDiagnosticTask
   - TESTING: TDiagnosticTask
   - Created Workspace Scanner
+    - Populates workspace and adds parser tasks
+
+**ISSUES**:
+* sending duplicate progress bar request causes an error
+* didOpen event adds a second document in workspace instead of updating it.
+* textDocument/documentSymbol taking 11 seconds because I am parsing workspace
+  - Need a progress bar
+  - textDocument/documentSymbol message doesn't contain workdone token
+    Added to capability but still doesn't send one!
+
 
 - Tested folder scanning options and selected fastest one.
 - Implementing workspace scanner in **test-workspace-scan.bmx** and **TWorkspaceScanTask.bmx**
+
+[] Need to delete TTestTask
 
 ### Test UNIQUE/ PRIORITY tasks
 - HOW: 
