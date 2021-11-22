@@ -3,7 +3,7 @@ This page will only be of interest to those of you who are following the develop
 If you want to talk more about the content of the logs, please head over to the Discord chat and I'll pick up from there.
 
 **Next Target**
-* Workspace symbols
+* Workspace symbols (Not just file symbols)
 
 ### Currently working on:
 - Created TTestTask
