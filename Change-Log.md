@@ -1,4 +1,15 @@
-**22/11/21**
+**22/11/21
+* Renamed TWorkspaceScanTask to TTaskWorkspaceScan
+* Renamed TDiagnosticTask to TTaskDiagnostic
+* Included TTaskDocumentParse.bmx
+* Created TTaskDocumentParse
+  - Moved TTextDocument.validate() into TTaskDocumentParse
+* Attached TWorkspaceScanTask to didOpen event
+* Split TWorkspaces and TWorkspace into own files
+* Flattened TFullTextDocument into TTextDocument
+* Updated unique comparison in TMEssageQueue.pushTaskQueue()
+
+**21/11/21**
 * Added TTask.post() which calls client.pushTaskQueue()
 * Added TTextDocument.isOpen:int to identify if a document is open in the client or not
 * added TTextDocument.new( uri ) to create a non-open document stub
@@ -6,7 +17,7 @@
 * included TWorkspaceScanTask.bmx
   - Scans the workspace adding all documents
 
-**21/11/21**
+**20/11/21**
 * Created Worklog and Change log pages on Wiki
 * Commented out Temporary Test Progress bar in initialised method
 * Language Server Protocol ENUM "MessageType" renamed "EMessageType"
