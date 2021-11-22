@@ -4,6 +4,7 @@
 * [Compiling the source](Compiling)
 * [[Features]]
 * [[Linting Rules]]
+* [[Diagnostics]]
 * [[Command Line Arguments]]
 * [[Configuration]]
 * [[Worklog]]
