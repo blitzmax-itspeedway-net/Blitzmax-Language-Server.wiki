@@ -1,3 +1,7 @@
+**23/11/21**
+* Included Crypto.MD5Digest
+* Added TTextDocument.computeChecksum()
+
 **22/11/21**
 * Renamed TWorkspaceScanTask to TTaskWorkspaceScan
 * Renamed TDiagnosticTask to TTaskDiagnostic
