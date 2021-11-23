@@ -4,7 +4,9 @@ If you want to talk more about the content of the logs, please head over to the 
 
 **Next Target**
 * Workspace symbols (Not just file symbols)
-  - Workspace cache for documents
+  - 23/11/21: Workspace cache for documents
+  - Workspace cache for SymbolTable - TBC
+  - Symboltable generation - TBC
 
 ### Currently working on:
 - Created TTestTask
