@@ -10,10 +10,20 @@ If you want to talk more about the content of the logs, please head over to the 
   - :question: Added unique TestTask to queue after onchange, but until diagnostics is a task, I cannot test this because it currently runs every onchange instead of as a unique task.
   - Commented out Document thread support - MUST ADD THIS AS A TASK NOW!
   - PROVED: Proved Task Priority and Unique tasks are working as expected.
-  - Added TDiagnosticTask.bmx containing TDiagnosticTask
+
+- Added TDiagnosticTask.bmx containing TDiagnosticTask
   - TESTING: TDiagnosticTask
   - Created Workspace Scanner
     - Populates workspace and adds parser tasks
+
+- Created TWorkspaceCache to manage cache file
+  - object self-creates folder and file .bls-cache/workspace.cache
+  - [] Need to make it a singleton with an instance() method
+  - [] BUG: Add file details doesn't check for updated records. 
+  - TODO:
+    - Add filechanged() method
+    - create filelist in variable so it doesn't have to go to disk each time
+    - SymbolTable Save/Get/Search
 
 **ISSUES**:
 * sending duplicate progress bar request causes an error
@@ -42,6 +52,9 @@ If you want to talk more about the content of the logs, please head over to the 
   - :question: Added dummy progress bar during initialise but it does nothing!
 - 21/11/21
   - Commented out the test progress bar until I have more info.
+- 22/11/21, it appears that workdone tokens are not sent in initialise event unless
+  they are enabled in the client using progressOnInitialization client option. See below
+  - https://github.com/microsoft/language-server-protocol/issues/904
 		
 ### Add support for outline|noprefix (noname) to Outline
 - 20/11/21:
