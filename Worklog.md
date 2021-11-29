@@ -4,43 +4,36 @@ If you want to talk more about the content of the logs, please head over to the 
 
 **Next Target**
 * Workspace symbols (Not just file symbols)
-  - 23/11/21: Workspace cache for documents
-  - Workspace cache for SymbolTable - TBC
-  - Symboltable generation - TBC
+  - Create workspace cache folder ".bls-cache" :heavy_check_mark: 
+  - Create workspace cache file ".bls-cache/workspace.cache" (SQlite) :heavy_check_mark:
+  - On workspace open/add etc: Create TASK to scan all files in the folder :heavy_check_mark:
+  - Add/update files in cache :heavy_check_mark:
+  - Strip out deleted file data :heavy_check_mark:
+  - Identify changed files from filedate, size and checksum :heavy_check_mark:
+  - Parse changed files and create AST :heavy_check_mark:
+    - extract symbols, save to cache :x:
+  - onChange/onSave should also update the cache :x:
 
-### Currently working on:
-- Created TTestTask
-  - :question: Added unique TestTask to queue after onchange, but until diagnostics is a task, I cannot test this because it currently runs every onchange instead of as a unique task.
-  - Commented out Document thread support - MUST ADD THIS AS A TASK NOW!
-  - PROVED: Proved Task Priority and Unique tasks are working as expected.
-
-- Added TDiagnosticTask.bmx containing TDiagnosticTask
-  - TESTING: TDiagnosticTask
-  - Created Workspace Scanner
-    - Populates workspace and adds parser tasks
-
-- Created TWorkspaceCache to manage cache file
-  - object self-creates folder and file .bls-cache/workspace.cache
-  - [] Need to make it a singleton with an instance() method
-  - [] BUG: Add file details doesn't check for updated records. 
-  - TODO:
-    - Add filechanged() method
-    - create filelist in variable so it doesn't have to go to disk each time
-    - SymbolTable Save/Get/Search
+### Current Tasks:
+* [ ] BUG in TWorkspace.open() - didOpen causing duplicate files in workspace
+* [ ] TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
+* [ ] Add Symbol table visitor and populate table
+* [ ] TWorkspaceCache: Add Symbol support to cache
+* [ ] TSymbolTable: Add visitor
+* [ ] Add document Symbol capability
+* [ ] Enable experimental document symbols 
+* [ ] Delete TTestTask
 
 **ISSUES**:
-* sending duplicate progress bar request causes an error
-* didOpen event adds a second document in workspace instead of updating it.
 * textDocument/documentSymbol taking 11 seconds because I am parsing workspace
   - Need a progress bar
   - textDocument/documentSymbol message doesn't contain workdone token
-    Added to capability but still doesn't send one!
+  - Added to capability but still doesn't send one!
+* initialise doesn't send a workDone token 
+  - 22/11/21, it appears that workdone tokens are not sent in initialise event unless they are enabled in the client using progressOnInitialization client option.
+  - See: https://github.com/microsoft/language-server-protocol/issues/904
 
 
-- Tested folder scanning options and selected fastest one.
-- Implementing workspace scanner in **test-workspace-scan.bmx** and **TWorkspaceScanTask.bmx**
-
-[] Need to delete TTestTask
 
 ### Test UNIQUE/ PRIORITY tasks
 - HOW: 
@@ -55,9 +48,7 @@ If you want to talk more about the content of the logs, please head over to the 
   - :question: Added dummy progress bar during initialise but it does nothing!
 - 21/11/21
   - Commented out the test progress bar until I have more info.
-- 22/11/21, it appears that workdone tokens are not sent in initialise event unless
-  they are enabled in the client using progressOnInitialization client option. See below
-  - https://github.com/microsoft/language-server-protocol/issues/904
+
 		
 ### Add support for outline|noprefix (noname) to Outline
 - 20/11/21:
@@ -75,21 +66,15 @@ If you want to talk more about the content of the logs, please head over to the 
   - send workspace/applyEdit (textedit) containing replacement text
 - NOTE: Linter should really only run after you type a space, :, ( etc and check last word/line (Autocorrect)
 
-### Add workspace symbols
-- HOW:
-  - Create workspace cache folder ".bls-cache" :heavy_check_mark: 
-  - Create workspace cache file ".bls-cache/workspace.cache" (SQlite)
-  - On workspace open/add etc: Create TASK to scan all files in the folder
-  - Add/update files in cache
-  - Strip out deleted file data
-  - Identify changed files from filedate, size and checksum
-  - Parse changed files, create AST, extract symbols, save to cache
-  - onChange/onSave should also update the cache.
+
 
 ### Logging and settings
 * Settings
   I cannot get this to work:
   https://code.visualstudio.com/api/language-extensions/language-server-extension-guide#using-configuration-settings-in-the-server
+
+## Generics
+* I'm using generics in TMessageQueue and I need to replace them with TList or TMap.
 
 ## Potential EXIT issue:
 14/11/21: It appears from the log that the application is quitting on Shutdown rather than Exit as I never receive the exit command and VSCODE reports an issue
