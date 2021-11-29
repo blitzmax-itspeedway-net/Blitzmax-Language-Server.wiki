@@ -1,3 +1,16 @@
+**29/11/21**
+* Revised TWorkspace.add()
+* Added TWorkspace.exists()
+* Workspace Cache is maintaining documents 
+* Change version to 0.3 as this is a milestone
+
+**26/11/21**
+* Included bah.database and bah.sqlite
+* Created and Included TWorkspaceCache
+* Created and Included TDBDocument
+* Attached cache controller to workspace
+* Added TTextDocument.loadFile()
+
 **23/11/21**
 * Included Crypto.MD5Digest
 * Added TTextDocument.computeChecksum()
