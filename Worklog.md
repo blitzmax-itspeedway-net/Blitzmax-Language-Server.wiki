@@ -14,6 +14,22 @@ If you want to talk more about the content of the logs, please head over to the 
     - extract symbols, save to cache :x:
   - onChange/onSave should also update the cache :x:
 
+SYMBOL | PARSER | VISITOR | SYMBOL TABLE | NOTES 
+--- | :-: | :-: | :-: | ---
+Const | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Enum Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Field | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+For Local | :warning: | :warning: | :x: | :warning: Not parsing correctly
+Function Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Global | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Include | :warning: | :warning: | :x: | :warning: Scoping issue
+Import | :warning: | :warning: | :x: | :warning: Scoping issue
+Interface Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Local | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Method Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Struct Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+Type Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
+
 ### Current Tasks:
 - [ ] TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
 * [ ] Add Symbol table visitor and populate table
@@ -32,7 +48,17 @@ If you want to talk more about the content of the logs, please head over to the 
   - 22/11/21, it appears that workdone tokens are not sent in initialise event unless they are enabled in the client using progressOnInitialization client option.
   - See: https://github.com/microsoft/language-server-protocol/issues/904
 
+### TEST-SYMBOL-TABLE
+- Create symbol table visitor
+- Support for function, method, struct, interface, type and enum
 
+Changes:
+- Moved TGift out into its own file.
+- TVisitor
+  - Replaced visit() method
+  - Replaced visitChildren() method
+- TBlitzMaxParser
+  - Added support for TK_Const that was missing!
 
 ### Test UNIQUE/ PRIORITY tasks
 - HOW: 
@@ -111,6 +137,7 @@ EOL |  :heavy_check_mark: | :heavy_check_mark: | n/a | :heavy_check_mark:
 OPTIONAL | :heavy_check_mark: | :x: | n/a | :x:
 PROGRAM	| :heavy_check_mark: | :heavy_check_mark: | n/a | n/a
 SKIPPED | :heavy_check_mark: | :x: | n/a | :x:
+Const | :heavy_check_mark: | :x: | n/a | :x:
 End | :heavy_check_mark: | :x: | n/a | :x:
 Enum | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Field | :heavy_check_mark: | :x: | n/a | :x:
