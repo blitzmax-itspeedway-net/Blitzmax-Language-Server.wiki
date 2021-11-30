@@ -1,3 +1,8 @@
+**30/11/21**
+* Moved Type TURI into file of its own
+* Fixed bug in TURI 
+* Resolved issue in TWorkspace.open()
+
 **29/11/21**
 * Revised TWorkspace.add()
 * Added TWorkspace.exists()
