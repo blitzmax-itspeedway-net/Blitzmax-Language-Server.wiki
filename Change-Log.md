@@ -2,6 +2,11 @@
 * Moved Type TURI into file of its own
 * Fixed bug in TURI 
 * Resolved issue in TWorkspace.open()
+* Moved genWorkDoneToken() into TClient
+* Created TClient.progress_register()
+* Created TClient.progress_begin() 
+* Created TClient.progress_end()
+* Created TClient.progress_update() 
 
 **29/11/21**
 * Revised TWorkspace.add()
