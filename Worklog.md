@@ -15,8 +15,7 @@ If you want to talk more about the content of the logs, please head over to the 
   - onChange/onSave should also update the cache :x:
 
 ### Current Tasks:
-* [ ] BUG in TWorkspace.open() - didOpen causing duplicate files in workspace
-* [ ] TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
+- [ ] TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
 * [ ] Add Symbol table visitor and populate table
 * [ ] TWorkspaceCache: Add Symbol support to cache
 * [ ] TSymbolTable: Add visitor
