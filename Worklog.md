@@ -16,28 +16,30 @@ If you want to talk more about the content of the logs, please head over to the 
 
 SYMBOL | PARSER | VISITOR | SYMBOL TABLE | NOTES 
 --- | :-: | :-: | :-: | ---
-Const | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Const | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Enum Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
-Field | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Field | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 For Local | :warning: | :warning: | :x: | :warning: Not parsing correctly
+Function Args | :x: | :x: | :x: | 
 Function Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
-Global | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Global | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 Include | :warning: | :warning: | :x: | :warning: Scoping issue
 Import | :warning: | :warning: | :x: | :warning: Scoping issue
 Interface Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
-Local | :warning: | :warning: | :x: | :warning: Bug in VARDECL node.
+Local | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+Method Args | :x: | :x: | :x: | 
 Method Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 Struct Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 Type Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 
 ### Current Tasks:
-- [ ] TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
-* [ ] Add Symbol table visitor and populate table
-* [ ] TWorkspaceCache: Add Symbol support to cache
-* [ ] TSymbolTable: Add visitor
-* [ ] Add document Symbol capability
-* [ ] Enable experimental document symbols 
-* [ ] Delete TTestTask
+* TSymbolTable: Add visitor :warning: IN TESTING
+- TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
+* TWorkspaceCache: Add Symbol support to cache (symbol_add(), symbol_delete(), symbol_update() etc)
+* Populate cache "symbols" table
+* Enable experimental document symbols 
+* Add documentSymbol capability
+* Delete TTestTask
 
 **ISSUES**:
 * textDocument/documentSymbol taking 11 seconds because I am parsing workspace
