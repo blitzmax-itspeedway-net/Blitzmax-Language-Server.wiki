@@ -20,6 +20,9 @@
 * :warning: Code diagnostics and "quick fixes" (when using TypeScript just write any function and the LSP goes "I don't know this function, but I found it in <other file.source>, do you want me to import it?" It even looks for functions from "modules)
   - :warning: Experimental
 * :x: Add an option to not show the prefix in the outline view. For example a method called "Convert" would not be displayed as "Method Convert()", but simply as "Convert()" - **GWRon**
+  - Will make this an option to hide all prefixes :x:
+* :x: id say "constructor" is better than "method" but "new" alone would also be enough, same with "delete" **FireballStarfish**
+  - Will make this an option to hide "Constructor"/"Destructor" prefixes. :x:
 
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
@@ -34,12 +37,12 @@ Diagnostics | :warning:<br>-x:diag | :information_source: Experimental
 Code Completion Provider | :x: | :information_source: Minor Testing Complete
 Resolve Provider | :x: | 
 Hovers | :x: | 
-Signature Help | :x: |
-Definition Provider | :x: | :information_source: Minor Testing Complete
-References Provider | :x: | 
+Signature Help | :x: | [VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
+Definition Provider | :x: | Go To Definition F12<br>:information_source: Minor Testing Complete
+References Provider | :x: | Go to References Shift+F12
 Document Highlight Provider | :x: |
 Document Symbol Provider | :heavy_check_mark: | Support for enum, function, interface, include, import, method, struct and type
-Workspace Symbol Provider | :x: |
+Workspace Symbol Provider | :warning: | :information_source: In Progress
 Code Action Provider | :x: |
 Codelens Provider | :x: |
 Color Provider | :x: |
