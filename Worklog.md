@@ -11,13 +11,11 @@ If you want to talk more about the content of the logs, please head over to the 
   - Strip out deleted file data :heavy_check_mark:
   - Identify changed files from filedate, size and checksum :heavy_check_mark:
   - Parse changed files and create AST :heavy_check_mark:
-    - extract symbols
-      - Symbol name :heavy_check_mark: 
-      - Symbol kind :heavy_check_mark: 
-      - Symbol location
-        - Symbol uri :heavy_check_mark: 
-        - Symbol range :x: 
-    - save to cache :x:
+    - extract symbols :heavy_check_mark: 
+    - save to cache :heavy_check_mark: 
+  - Create argument to enable experimental document symbols :construction: :
+  - Create workspace symbol event handler :x:
+  - Enable workspace symbol provider capability (Experimental)
   - onChange/onSave should also update the cache :x:
 
 SYMBOL | PARSER | VISITOR | SYMBOL TABLE | NOTES 
@@ -39,13 +37,13 @@ Struct Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 Type Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: 
 
 ### Current Tasks:
-* TSymbolTable: Add visitor :warning: IN TESTING
+* TSymbolTable: Add visitor :heavy_check_mark: 
 - TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
-* TWorkspaceCache: Add Symbol support to cache (symbol_add(), symbol_delete(), symbol_update() etc)
-* Populate cache "symbols" table
-* Enable experimental document symbols 
-* Add documentSymbol capability
-* Delete TTestTask
+* TWorkspaceCache: Add Symbol support to cache :heavy_check_mark:
+* Populate cache "symbols" table :heavy_check_mark:
+* Enable experimental document symbols :construction: 
+* Add documentSymbol capability :x:
+* Delete TTestTask :x:
 
 **ISSUES**:
 * textDocument/documentSymbol taking 11 seconds because I am parsing workspace
