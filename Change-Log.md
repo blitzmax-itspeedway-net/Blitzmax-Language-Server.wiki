@@ -1,5 +1,7 @@
 **3/12/21**
 * Added new() and reveal() to TLocation
+* Added TLanguageServer.on_workspace_symbol() handler
+* Merged TSymbolTable and TSymbolTable visitor into BLS
 
 **2/12/21**
 * Moved TGift out into its own file.
