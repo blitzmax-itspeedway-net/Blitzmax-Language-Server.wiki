@@ -11,7 +11,12 @@ If you want to talk more about the content of the logs, please head over to the 
   - Strip out deleted file data :heavy_check_mark:
   - Identify changed files from filedate, size and checksum :heavy_check_mark:
   - Parse changed files and create AST :heavy_check_mark:
-    - extract symbols :warning: Part Complete
+    - extract symbols
+      - Symbol name :heavy_check_mark: 
+      - Symbol kind :heavy_check_mark: 
+      - Symbol location
+        - Symbol uri :heavy_check_mark: 
+        - Symbol range :x: 
     - save to cache :x:
   - onChange/onSave should also update the cache :x:
 
@@ -55,15 +60,6 @@ Type Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 - Create symbol table visitor
 - Support for function, method, struct, interface, type and enum
 - Added Const, Field, Global and Field
-
-Changes:
-- Moved TGift out into its own file.
-- TVisitor
-  - Replaced visit() method
-  - Replaced visitChildren() method
-- TBlitzMaxParser
-  - Added support for TK_Const that was missing!
-  - Fixed VarDef issue affecting Const, Local, Field and Global
 
 ### Test UNIQUE/ PRIORITY tasks
 - HOW: 
