@@ -1,3 +1,15 @@
+**3/12/21**
+* Added new() and reveal() to TLocation
+
+**2/12/21**
+* Moved TGift out into its own file.
+* TVisitor
+  - Replaced visit() method
+  - Replaced visitChildren() method
+* TBlitzMaxParser
+  - Added support for TK_Const that was missing!
+  - Fixed VarDef issue affecting Const, Local, Field and Global
+
 **30/11/21**
 * Moved Type TURI into file of its own
 * Fixed bug in TURI 
