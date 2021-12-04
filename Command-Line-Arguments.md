@@ -38,3 +38,4 @@ Settings can also be combined. The above example can also be configured like thi
 | -ast  | :information_source: | DEPRECIATED - Please use _**-o:ast**_
 | -eol  | :information_source: | DEPRECIATED - Please use _**-o:eol**_
 | -x:diag  | :warning:<br>Experimental | Provides diagnostics information
+| -x:wsym  | :warning:<br>Experimental | Provides workspace symbols
