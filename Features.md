@@ -42,7 +42,7 @@ Definition Provider | :x: | Go To Definition F12<br>:information_source: Minor T
 References Provider | :x: | Go to References Shift+F12
 Document Highlight Provider | :x: |
 Document Symbol Provider | :heavy_check_mark: | Support for enum, function, interface, include, import, method, struct and type
-Workspace Symbol Provider | :warning: | :information_source: In Progress
+Workspace Symbol Provider | :warning:<br>-x:wsym | :information_source: Experimental
 Code Action Provider | :x: |
 Codelens Provider | :x: |
 Color Provider | :x: |
