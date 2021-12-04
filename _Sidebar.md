@@ -7,5 +7,6 @@
 * [[Diagnostics]]
 * [[Command Line Arguments]]
 * [[Configuration]]
+* [[Known Issues]]
 * [[Worklog]]
 * [[Change Log]]
