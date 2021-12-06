@@ -1,4 +1,5 @@
-## Adding Command Line Arguments
+**Adding Command Line Arguments to VSCODE**
+
 * From main menu, select File | Preferences > Settings
 * Select "User" tab
 * Expand the section titled "Extensions"
@@ -22,20 +23,40 @@ Settings can also be combined. The above example can also be configured like thi
     ],
 ```
 
-## Settings
+**Settings**
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
 | -o:ast | :heavy_check_mark: | Displays AST instead of Document Symbols in Outline<br>:warning: Some nodes incomplete
 | -o:eol  | :heavy_check_mark: | Displays EOL nodes in the AST (disabled by default)
-| -o:notype | :warning:<br>Experimental | Do not display the node type in Outline.
+| -o:noname | :warning:<br>Experimental | Do not display the node type in Outline.
 
-## Experimental Features
-**These features are being tested and may contain bugs or be incomplete.**
+**Experimental Features**
+
+:warning: These features are being tested and may contain bugs or be incomplete.
 
 | *ARG* | *STATE* | *PURPOSE* |
 | :-: | :-: | --------
-| -ast  | :information_source: | DEPRECIATED - Please use _**-o:ast**_
-| -eol  | :information_source: | DEPRECIATED - Please use _**-o:eol**_
 | -x:diag  | :warning:<br>Experimental | Provides diagnostics information
 | -x:wsym  | :warning:<br>Experimental | Provides workspace symbols
+
+**Command line**
+
+The following command line arguments are designed to be used from a terminal/command prompt:
+
+| *ARG* | *PURPOSE* |
+| ----- | --------
+| --help, -h, /?  | Show help
+| --version, -v, /v  | Show Version
+| set &lt;key&gt; &lt;value&gt; | Update a setting in the configuration file
+| unset &lt;key&gt;<br>clear &lt;key&gt; | Reset a setting in the configuration file
+
+set and unset can be used to configure linting rules. For example, to enable rule "xyz" to value 1 you could type the following at the command line:
+```
+   bls set linting.xyz 1
+```
+
+
+
+
+
