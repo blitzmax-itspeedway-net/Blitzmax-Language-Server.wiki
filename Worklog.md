@@ -13,9 +13,10 @@ If you want to talk more about the content of the logs, please head over to the 
   - Parse changed files and create AST :heavy_check_mark:
     - extract symbols :heavy_check_mark: 
     - save to cache :heavy_check_mark: 
-  - Create argument to enable experimental document symbols :construction: :
+  - Create argument to enable experimental document symbols :heavy_check_mark:
+  - Enable workspace symbol provider capability (Experimental) :heavy_check_mark: 
+  - :x: ISSUE - NOT GETTING workspace/symbols messages from client!!!
   - Create workspace symbol event handler :x:
-  - Enable workspace symbol provider capability (Experimental)
   - onChange/onSave should also update the cache :x:
 
 SYMBOL | PARSER | VISITOR | SYMBOL TABLE | NOTES 
@@ -41,11 +42,12 @@ Type Name | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:
 - TWorkspaceCache: create local filelist so it doesn't have to go to disk each time
 * TWorkspaceCache: Add Symbol support to cache :heavy_check_mark:
 * Populate cache "symbols" table :heavy_check_mark:
-* Enable experimental document symbols :construction: 
-* Add documentSymbol capability :x:
+* Enable experimental document symbols ::heavy_check_mark:
+* Add workspaceSymbol capability :heavy_check_mark:
 * Delete TTestTask :x:
 
 **ISSUES**:
+* Not receiving workspace symbol messages from client...!
 * textDocument/documentSymbol taking 11 seconds because I am parsing workspace
   - Need a progress bar
   - textDocument/documentSymbol message doesn't contain workdone token
