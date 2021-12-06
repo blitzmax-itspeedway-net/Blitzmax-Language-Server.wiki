@@ -1,3 +1,11 @@
+**6/12/21**
+* Added search(), is() support to bmx.json to help with client capability detection
+* Fixed bug in TArguments that crashes bls if valid argument table (JSON) is invalid
+* Added experimental argument -x:wsym
+* Enabled Workspace Symbol Provider
+* ** Not receiving workspace symbol messages from client**
+* Pushed to github
+
 **3/12/21**
 * Added new() and reveal() to TLocation
 * Added TLanguageServer.on_workspace_symbol() handler
