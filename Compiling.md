@@ -6,6 +6,13 @@
 * [bmx.parser](https://github.com/blitzmax-itspeedway-net/parser.mod)
 * [bmx.json](https://github.com/blitzmax-itspeedway-net/json.mod)
 
+You will also need two of [Bruceys modules](https://github.com/maxmods/bah.mod):
+* bah.database
+* bah.dbsqlite
+
+To install Bruceys modules: Download the ZIP, extract the files and then copy the required module folders to ```mods/bah.mod/```.
+
+
 ## Language Server
 Download the source for the language server, unzip it and compile it in release mode.
 
