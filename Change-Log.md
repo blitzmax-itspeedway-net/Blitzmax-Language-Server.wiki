@@ -1,3 +1,7 @@
+**9/12/21**
+* Added EmptyRequest() to responses.bmx
+* Fixed issue in TWorkspace.getConfiguration() where ID was not added to workspace/configuration request
+
 **6/12/21**
 * Added search(), is() support to bmx.json to help with client capability detection
 * Fixed bug in TArguments that crashes bls if valid argument table (JSON) is invalid
