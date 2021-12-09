@@ -7,6 +7,11 @@ If you want to talk more about the content of the logs, please head over to the 
 
 ### Current Tasks:
 * Delete TTestTask :x:
+* Fix workspace/configuration message :heavy_check_mark:
+* Update Message receiver to cache sent requests and tie them to responses. :x:
+* Create handler for workspace/configuration :construction: 
+* Identify "MAIN" workspace source file :x:
+* Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
 
 ### Experimental support for linting
 - HOW:
