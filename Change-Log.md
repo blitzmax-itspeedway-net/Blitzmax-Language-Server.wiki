@@ -4,6 +4,11 @@
 * Updated TMessage to use class:int instead of request:int
 * Updated TLanguageServer.ReceiverThread() to use message class
 * Updated TEventHandler.distribute() to use message class
+* Updated event handlers with second argument to be used for request
+* Added TLanguageServer.matchResponseToRequest()
+* Updated TLanguageServer.send() to classify REQUEST/RESPONSE/NOTIFICATION
+* Configured TMessage expiration of 5 minutes for Request/Responses.
+* Enabled TLanguageServer.on_workspace_configuration()
 
 **9/12/21**
 * Added EmptyRequest() to responses.bmx
