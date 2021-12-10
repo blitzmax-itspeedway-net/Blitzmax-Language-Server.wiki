@@ -1,3 +1,10 @@
+**10/12/21**
+* Added constants to TMessage
+* Added TMessage.classify() and TMessage.className()
+* Updated TMessage to use class:int instead of request:int
+* Updated TLanguageServer.ReceiverThread() to use message class
+* Updated TEventHandler.distribute() to use message class
+
 **9/12/21**
 * Added EmptyRequest() to responses.bmx
 * Fixed issue in TWorkspace.getConfiguration() where ID was not added to workspace/configuration request
