@@ -1,3 +1,9 @@
+**12/11/21**
+* Updated TTask to support blocking or threaded tasks.
+* Added new TTaskQueue type
+* Added TTaskWorkspaceScan.launch()
+* Added TTaskDocumentParse.launch()
+
 **10/12/21**
 * Added constants to TMessage
 * Added TMessage.classify() and TMessage.className()
