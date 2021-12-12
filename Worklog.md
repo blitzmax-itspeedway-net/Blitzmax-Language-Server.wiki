@@ -7,8 +7,18 @@ If you want to talk more about the content of the logs, please head over to the 
 * Remove generics in TMessageQueue
   * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
   * Move existing tasks over to new TTaskQueue :construction: 
+  * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks
   * Move Send/Receive from threads into Threaded tasks :x:
+    - TLanguageServer.ReceiverThread :x:
+      - Threaded Task
+      - Calls TLSP_STDIO.getRequest to get inbound data
+      - Adds messages to the task queue
+      - Replace with task the simply calls comms.read() and pushes task.
+    - TLanguageServer.SenderThread :x:
+      - Replace with task that simply calls comms.send()
+    - Create STDIO Task instead of TLSP_StdIo object
   * Update Client-Response handler :x:
+  * Update TEventHandler :x:
 * Workspace configuration
   * Delete TTestTask :x:
   * Fix workspace/configuration message :heavy_check_mark:
