@@ -2,18 +2,26 @@ This page will only be of interest to those of you who are following the develop
 
 If you want to talk more about the content of the logs, please head over to the Discord chat and I'll pick up from there.
 
-**Next Target**
+## Next Target
+
+* Remove generics in TMessageQueue
+  * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
+  * Move existing tasks over to new TTaskQueue :construction: 
+  * Move Send/Receive from threads into Threaded tasks :x:
+  * Update Client-Response handler :x:
 * Workspace configuration
+  * Delete TTestTask :x:
+  * Fix workspace/configuration message :heavy_check_mark:
+  * Update Message receiver to cache sent requests and tie them to responses. :x:
+  * Create handler for workspace/configuration :construction: 
+  * Identify "MAIN" workspace source file :x:
+  * Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
 
-### Current Tasks:
-* Delete TTestTask :x:
-* Fix workspace/configuration message :heavy_check_mark:
-* Update Message receiver to cache sent requests and tie them to responses. :x:
-* Create handler for workspace/configuration :construction: 
-* Identify "MAIN" workspace source file :x:
-* Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
+## Current Tasks:
 
-### Experimental support for linting
+* Implementing new TTaskQueue in place of TMessageQueue
+
+## Experimental support for linting
 - HOW:
   - Initially this will only be keywords
   - Create linter TASK that is added as unique/low
@@ -24,7 +32,7 @@ If you want to talk more about the content of the logs, please head over to the 
   - send workspace/applyEdit (textedit) containing replacement text
 - NOTE: Linter should really only run after you type a space, :, ( etc and check last word/line (Autocorrect)
 
-### Logging and settings
+## Logging and settings
 * Settings
   I cannot get this to work:
   https://code.visualstudio.com/api/language-extensions/language-server-extension-guide#using-configuration-settings-in-the-server
