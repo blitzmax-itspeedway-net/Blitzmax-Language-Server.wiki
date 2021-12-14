@@ -7,6 +7,12 @@ If you want to talk more about the content of the logs, please head over to the 
 * Remove generics in TMessageQueue
   * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
   * Move existing tasks over to new TTaskQueue :construction: 
+    - TTaskWorkspaceScan :heavy_check_mark: 
+    - TTaskDocumentParser :heavy_check_mark:
+    - TClientRequest :x:
+    - TClientNotification :x:
+    - TServerRequest :x:
+    - TClientResponse :x:
   * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks
     - TClient is the comms parent. So we need to extend that.
   * Move Send/Receive from threads into Threaded tasks :x:
