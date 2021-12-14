@@ -1,3 +1,6 @@
+**14/11/21**
+* Fixed bug in TTaskDocumentParse.launch()
+
 **12/11/21**
 * Updated TTask to support blocking or threaded tasks.
 * Added new TTaskQueue type
