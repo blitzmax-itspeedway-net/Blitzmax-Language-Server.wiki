@@ -1,3 +1,20 @@
+**15/11/21**
+* Created TTaskReceiver to replace TLanguageServer.ReceiverThread()
+* Fixed bug in TArguments
+* Added TLSP_StdIO Extends TClient
+* Added TLSP_TCP Extends TClient
+* TClient now extends TEventHandler (instead of TMessageQueue)
+* Commented out abstract TLanguageServer.run()
+* Commented out abstract TLanguageServer.getRequest()
+* TMessageQueue is redundant - Removed
+* TClient_StdIO is redundant - Removed
+* TClient_TCP is redundant - Removed
+* Depreciated TTask.execute()
+* Depreciated TTask.post() [Zero argument method]
+* Depreciated TLanguageServer.ReceiverThread()
+* Depreciated TLanguageServer.SenderThread()
+* Fixed bug in TTaskReceiver
+
 **14/11/21**
 * Fixed bug in TTaskDocumentParse.launch()
 
