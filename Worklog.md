@@ -55,7 +55,31 @@ If you want to talk more about the content of the logs, please head over to the 
   "jsonrpc": "2.0"
 }
 ```
-
+**REQUEST**
+```
+{
+  "created": 36349039,
+  "id": 1,
+  "jsonrpc": "2.0",
+  "method": "workspace/configuration",
+  "params": [
+    {
+      "scopeUri": "file: ///home/si/dev/example"
+    }
+  ]
+}
+```
+**RESPONSE**
+```
+{
+  "error": {
+    "code": -32603,
+    "message": "Request workspace/configuration failed with message:  e.items is not iterable"
+  },
+  "id": 1,
+  "jsonrpc": "2.0"
+}
+```
 ## Experimental support for linting
 - HOW:
   - Initially this will only be keywords
