@@ -4,18 +4,21 @@ If you want to talk more about the content of the logs, please head over to the 
 
 ## Next Target
 
-* Remove generics in TMessageQueue
+* Remove generics in TMessageQueue :heavy_check_mark:
   * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
   * Move existing tasks over to new TTaskQueue :heavy_check_mark:
   * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks :heavy_check_mark:
   * Move Send/Receive from threads into Threaded tasks :heavy_check_mark:
-  * Update Client-Response handler :x:
-  * Update TEventHandler :x:
-* Workspace configuration
+  * Update Client-Response handler :heavy_check_mark:
+  * Update TEventHandler :heavy_check_mark:
+* Workspace configuration :construction: 
   * Delete TTestTask :heavy_check_mark:
   * Fix workspace/configuration message :heavy_check_mark:
-  * Update Message receiver to cache sent requests and tie them to responses. :x:
-  * Create handler for workspace/configuration :construction: 
+  * Update Message receiver to cache sent requests and tie them to responses. :heavy_check_mark:
+  * Create handler for workspace/configuration :heavy_check_mark: 
+  * Identify what section(s) I need to request in workspace/configuration request :x: 
+  * Fix ServerRequest message timeout bug
+    - Response=0 is returned, but Response=1 finds empty buffer! :lady_beetle: 
   * Identify "MAIN" workspace source file :x:
   * Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
 * Fix bug with cancel_request that I appear to have introduced! :x:
@@ -24,7 +27,33 @@ If you want to talk more about the content of the logs, please head over to the 
 
 ## Current Tasks:
 
-* Implementing new TTaskQueue in place of TMessageQueue
+* Workspace/Configuration support
+
+**REQUEST**
+```
+{
+  "created": 12175058,
+  "id": 0,
+  "jsonrpc": "2.0",
+  "method": "workspace/configuration",
+  "params": [
+    {
+      "scopeUri": "file: ///"
+    }
+  ]
+}
+```
+**RESPONSE**
+```
+{
+  "error": {
+    "code": -32603,
+    "message": "Request workspace/configuration failed with message:  e.items is not iterable"
+  },
+  "id": 0,
+  "jsonrpc": "2.0"
+}
+```
 
 ## Experimental support for linting
 - HOW:
