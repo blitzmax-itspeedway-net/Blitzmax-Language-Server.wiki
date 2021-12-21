@@ -4,7 +4,7 @@
 * Created TTaskSend to replace direct message sending
   - Removed TClient.sendMessage()
   - Updated all calls to TClient.SendMessage
-* **Pushed V0.3, build 271**
+* **PUSHED V0.3, build 271**
 * Created TServerRequest Extends TMessage
 * Requests buffer updated to use TServerRequest
 * Updated TLanguageServer.matchResponseToRequest()
@@ -16,7 +16,9 @@
   - TLSP_StdIO.bmx
   - TLSP_TCP.bmx
   - TMessageQueue.bmx
-* **Pushed V0.3, build 284**
+* **PUSHED V0.3, build 284**
+* Fixed message timeout bug
+* **PUSHED V0.3, build 290**
 
 **15/11/21**
 * Created TTaskReceiver to replace TLanguageServer.ReceiverThread()
