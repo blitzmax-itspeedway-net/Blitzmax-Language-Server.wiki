@@ -6,28 +6,13 @@ If you want to talk more about the content of the logs, please head over to the 
 
 * Remove generics in TMessageQueue
   * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
-  * Move existing tasks over to new TTaskQueue :construction: 
-    - TTaskWorkspaceScan :heavy_check_mark: 
-    - TTaskDocumentParser :heavy_check_mark:
-    - TClientRequest :x:
-    - TClientNotification :x:
-    - TServerRequest :x:
-    - TClientResponse :x:
-  * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks
-    - TClient is the comms parent. So we need to extend that.
-  * Move Send/Receive from threads into Threaded tasks :x:
-    - TLanguageServer.ReceiverThread :x:
-      - Threaded Task
-      - Calls TLSP_STDIO.getRequest to get inbound data
-      - Adds messages to the task queue
-      - Replace with task the simply calls comms.read() and pushes task.
-    - TLanguageServer.SenderThread :x:
-      - Replace with task that simply calls comms.send()
-    - Create STDIO Task instead of TLSP_StdIo object
+  * Move existing tasks over to new TTaskQueue :heavy_check_mark:
+  * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks :heavy_check_mark:
+  * Move Send/Receive from threads into Threaded tasks :heavy_check_mark:
   * Update Client-Response handler :x:
   * Update TEventHandler :x:
 * Workspace configuration
-  * Delete TTestTask :x:
+  * Delete TTestTask :heavy_check_mark:
   * Fix workspace/configuration message :heavy_check_mark:
   * Update Message receiver to cache sent requests and tie them to responses. :x:
   * Create handler for workspace/configuration :construction: 
