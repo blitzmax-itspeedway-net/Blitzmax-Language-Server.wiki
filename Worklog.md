@@ -18,6 +18,9 @@ If you want to talk more about the content of the logs, please head over to the 
   * Create handler for workspace/configuration :construction: 
   * Identify "MAIN" workspace source file :x:
   * Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
+* Fix bug with cancel_request that I appear to have introduced! :x:
+  * Handler was previously in TMessageQueue (Depreciated)
+  * Need to move it to TLanguageServer
 
 ## Current Tasks:
 
