@@ -19,6 +19,8 @@
 * **PUSHED V0.3, build 284**
 * Fixed message timeout bug
 * **PUSHED V0.3, build 290**
+* Fixed TServerRequest bad reply.
+* **PUSHED V0.3, build 292**
 
 **15/11/21**
 * Created TTaskReceiver to replace TLanguageServer.ReceiverThread()
