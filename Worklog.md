@@ -39,7 +39,7 @@ If you want to talk more about the content of the logs, please head over to the 
   "method": "workspace/configuration",
   "params": [
     {
-      "scopeUri": "file: ///"
+      "scopeUri": "file:///"
     }
   ]
 }
@@ -49,7 +49,7 @@ If you want to talk more about the content of the logs, please head over to the 
 {
   "error": {
     "code": -32603,
-    "message": "Request workspace/configuration failed with message:  e.items is not iterable"
+    "message": "Request workspace/configuration failed with message: e.items is not iterable"
   },
   "id": 0,
   "jsonrpc": "2.0"
@@ -64,7 +64,7 @@ If you want to talk more about the content of the logs, please head over to the 
   "method": "workspace/configuration",
   "params": [
     {
-      "scopeUri": "file: ///home/si/dev/example"
+      "scopeUri": "file:///home/si/dev/example"
     }
   ]
 }
@@ -74,7 +74,7 @@ If you want to talk more about the content of the logs, please head over to the 
 {
   "error": {
     "code": -32603,
-    "message": "Request workspace/configuration failed with message:  e.items is not iterable"
+    "message": "Request workspace/configuration failed with message: e.items is not iterable"
   },
   "id": 1,
   "jsonrpc": "2.0"
