@@ -17,9 +17,8 @@ If you want to talk more about the content of the logs, please head over to the 
   * Update Message receiver to cache sent requests and tie them to responses. :heavy_check_mark:
   * Create handler for workspace/configuration :heavy_check_mark: 
   * Identify what section(s) I need to request in workspace/configuration request :x: 
-  * :lady_beetle: Fix ServerRequest message timeout bug :heavy_check_mark:
-  * :lady_beetle: distribute() sends error for ServerRequest.
-    - {"error":{"code":"-32603","message":"Handler failed to respond"},"id":null,"jsonrpc":"2.0"}
+  * :lady_beetle: Fix ServerRequest message timeout bug - FIXED :heavy_check_mark:
+  * :lady_beetle: distribute() sends error for ServerRequest - FIXED :heavy_check_mark:
   * Identify "MAIN" workspace source file :x:
   * Fix diagnostics to only report SuperStrict/Strict/Framework missing in MAIN file.
 * :lady_beetle: Fix bug with cancel_request that I appear to have introduced! :x:
