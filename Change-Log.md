@@ -1,14 +1,34 @@
+**21/12/21**
+* Fixed several bugs
+* **PUSHED V0.3, build 263**
+* Created TTaskSend to replace direct message sending
+  - Removed TClient.sendMessage()
+  - Updated all calls to TClient.SendMessage
+* **Pushed V0.3, build 271**
+* Created TServerRequest Extends TMessage
+* Requests buffer updated to use TServerRequest
+* Updated TLanguageServer.matchResponseToRequest()
+* Removed "result" argument from Server Requests
+* Updated arguments on message handlers (Removed notused:object)
+* TTaskReceiver now looks up server request and appends response
+  - Previously it sent request and response as different arguments
+* Deleted depreciated files:
+  - TLSP_StdIO.bmx
+  - TLSP_TCP.bmx
+  - TMessageQueue.bmx
+* **Pushed V0.3, build 284**
+
 **15/11/21**
 * Created TTaskReceiver to replace TLanguageServer.ReceiverThread()
 * Fixed bug in TArguments
-* Added TLSP_StdIO Extends TClient
-* Added TLSP_TCP Extends TClient
+* Added TClient_StdIO Extends TClient
+* Added TClient_TCP Extends TClient
 * TClient now extends TEventHandler (instead of TMessageQueue)
 * Commented out abstract TLanguageServer.run()
 * Commented out abstract TLanguageServer.getRequest()
 * TMessageQueue is redundant - Removed
-* TClient_StdIO is redundant - Removed
-* TClient_TCP is redundant - Removed
+* TLSP_StdIO is redundant - Removed
+* TLSP_TCP is redundant - Removed
 * Depreciated TTask.execute()
 * Depreciated TTask.post() [Zero argument method]
 * Depreciated TLanguageServer.ReceiverThread()
