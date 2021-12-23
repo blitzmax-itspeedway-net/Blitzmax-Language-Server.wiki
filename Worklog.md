@@ -2,17 +2,17 @@ This page will only be of interest to those of you who are following the develop
 
 If you want to talk more about the content of the logs, please head over to the Discord chat and I'll pick up from there.
 
+## Current Tasks:
+
 ## Next Target
 
-* Remove generics in TMessageQueue :heavy_check_mark:
-  * Re-write TMessageQueue as TTaskQueue to remove generics :heavy_check_mark:
-  * Move existing tasks over to new TTaskQueue :heavy_check_mark:
-  * Replace TLSP_StdIO / TLSP_TCP with communication types that launch threaded tasks :heavy_check_mark:
-  * Move Send/Receive from threads into Threaded tasks :heavy_check_mark:
-  * Update Client-Response handler :heavy_check_mark:
-  * Update TEventHandler :heavy_check_mark:
-* Workspace configuration :construction: 
-  * Delete TTestTask :heavy_check_mark:
+* Module scanner
+  - Extract public symbols/signature
+    - Function, Method, Type
+    - Enum, Struct, Const, Global
+  - Build module cache
+* 
+* Workspace configuration :construction:
   * Fix workspace/configuration message :heavy_check_mark:
   * Update Message receiver to cache sent requests and tie them to responses. :heavy_check_mark:
   * Create handler for workspace/configuration :heavy_check_mark: 
@@ -25,9 +25,8 @@ If you want to talk more about the content of the logs, please head over to the 
   * Handler was previously in TMessageQueue (Depreciated)
   * Need to move it to TLanguageServer
 
-## Current Tasks:
-
-* Workspace/Configuration support
+## Workspace/Configuration
+I am currently getting an error that I cannot source. Will look into this at a letter date.
 
 **REQUEST**
 ```
