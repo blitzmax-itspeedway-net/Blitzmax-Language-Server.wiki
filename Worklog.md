@@ -2,7 +2,9 @@ This page will only be of interest to those of you who are following the develop
 
 If you want to talk more about the content of the logs, please head over to the Discord chat and I'll pick up from there.
 
-## Current Tasks:
+## Currently working on:
+
+* Module scanner
 
 ## Next Target
 
@@ -26,7 +28,7 @@ If you want to talk more about the content of the logs, please head over to the 
   * Need to move it to TLanguageServer
 
 ## Workspace/Configuration
-I am currently getting an error that I cannot source. Will look into this at a letter date.
+I am currently getting an error that I cannot source. Will look into this at a later date.
 
 **REQUEST**
 ```
@@ -78,6 +80,7 @@ I am currently getting an error that I cannot source. Will look into this at a l
   "jsonrpc": "2.0"
 }
 ```
+
 ## Experimental support for linting
 - HOW:
   - Initially this will only be keywords
@@ -89,13 +92,22 @@ I am currently getting an error that I cannot source. Will look into this at a l
   - send workspace/applyEdit (textedit) containing replacement text
 - NOTE: Linter should really only run after you type a space, :, ( etc and check last word/line (Autocorrect)
 
+## Autocomplete
+
+I intend to progress this once the module scanner and symbol extraction has been completed
+
+## Signature Help
+
+I intend to progress this once the module scanner and symbol extraction has been completed
+
+## Hover Provider
+
+I intend to progress this once the module scanner and symbol extraction has been completed
+
 ## Logging and settings
 * Settings
   I cannot get this to work:
   https://code.visualstudio.com/api/language-extensions/language-server-extension-guide#using-configuration-settings-in-the-server
-
-## Generics
-* I'm using generics in TMessageQueue and I need to replace them with TList or TMap.
 
 ## Potential EXIT issue:
 14/11/21: It appears from the log that the application is quitting on Shutdown rather than Exit as I never receive the exit command and VSCODE reports an issue
