@@ -8,5 +8,6 @@
 * [[Command Line Arguments]]
 * [[Configuration]]
 * [[Known Issues]]
+* [[Roadmap]]
 * [[Worklog]]
 * [[Change Log]]
