@@ -34,3 +34,12 @@
     - Signature Help
     - Go to definition
 8. Linting - 0%
+9. Better Roadmap !
+
+Test | State | Percentage
+---- | ----- | :-:
+Outline Language Server | 🟩🟩🟩🟩🟩 | 100%
+**AST**<br>* Lexer<br>* Parser | 🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛| 90%
+**Documents** | 🟩🟩🟩🟩🟩 | 100%
+**Workspaces** | 🟩🟩🟩🟩🟩 | 100%
+Testing | 🟩⬛⬛⬛⬛ | 25%
