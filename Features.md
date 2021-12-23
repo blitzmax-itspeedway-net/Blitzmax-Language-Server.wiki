@@ -11,10 +11,12 @@
 8. :x: Hover
 9. :x: Find References
 10. :x: Document reformatting 
+11. :x: Code snippets (including custom ones)
+    - will be part of auto correct
 
 ### Other Requests
-* :heavy_check_mark: The Outliner (Document Symbols) doesn't work so well in the base extension, so that's something I'd like to see properly updated at some point as well
-* :x: A "formater" that supports "on type" so that it capitalises, at least, function names correctly as you type
+* :heavy_check_mark: The Outliner (Document Symbols) 
+* :x: A "formatter" that supports "on type" so that it capitalises, at least, function names correctly as you type
   - Currently collecting "rules" to be implemented
   - [[Linting Rules]]
 * :warning: Code diagnostics and "quick fixes" (when using TypeScript just write any function and the LSP goes "I don't know this function, but I found it in <other file.source>, do you want me to import it?" It even looks for functions from "modules)
