@@ -1,0 +1,36 @@
+1. Outline Language Server - 100%
+2. AST
+  - Lexer - 100%
+  - Parser - 90%
+  - AST - 100%
+3. Documents
+  - Document Scanner - 100%
+  - Document Symbols - 100%
+  - onOpen/onClose - 100%
+  - onChange - 100%
+4. Workspace Support
+  - Workspace scanner - 100%
+  - Workspace symbols - 100%
+  - Workspace config - 50% 🐞 
+    - Identify "Main" file - 0%
+5. Module Support - 0%
+  - Module scanner - 0%
+  - Module symbols - 0%
+6. Diagnostics - 10% - Experimental
+  - Outline messaging - 100%
+  - Main file diagnosis
+    - **Need workspace config to continue**
+    - strict/superstrict detection
+    - framework / module support
+    - import support
+    - missing import suggestions
+  - Missing included files - 0%
+  - Unknown symbols - 0%
+    - **Need module symbols first**
+7. Features
+  - **Waiting on Module Symbols**
+    - Autocomplete
+    - Hover
+    - Signature Help
+    - Go to definition
+8. Linting - 0%
