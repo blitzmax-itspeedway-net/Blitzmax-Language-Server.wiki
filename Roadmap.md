@@ -42,7 +42,7 @@ Test | State | Notes
 **AST**<br>* Lexer<br>* Parser | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛| 90%
 **Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | 🟩🟩🟩🟩🟩 | 100%
 **Workspaces**<br>Workspace scanner<br>Workspace symbols<br>Workspace config<br>Identify "Main" file | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟥<br>⬛⬛⬛⬛⬛ | <br>100%<br>100%<br>🐞<br>0%
-**Module Support**<br>Module scanner<br>Module symbols | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | 🚧 In progress
-**Features**<br>Autocomplete<br>Hover<br>Signature Help<br>Go to definition | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | <br><br>Experimental<br><br><br>
+**Modules**<br>Module scanner<br>Module symbols | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | 🚧 In progress
+**Features**<br>Code Completion<br>Hover<br>Signature Help<br>Go to definition | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | <br><br>Experimental<br><br><br>
 **Diagnostics** | ⬛⬛⬛⬛⬛ |
 **Linting** | ⬛⬛⬛⬛⬛ |
