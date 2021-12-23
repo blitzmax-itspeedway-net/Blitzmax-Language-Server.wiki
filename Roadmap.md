@@ -36,10 +36,10 @@
 8. Linting - 0%
 9. Better Roadmap !
 
-Test | State | Percentage
----- | ----- | :-:
+Test | State | Notes
+---- | ----- | -----
 Outline Language Server | 🟩🟩🟩🟩🟩 | V0.1, 2021
 **AST**<br>* Lexer<br>* Parser | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛| 90%
-**Documents** | 🟩🟩🟩🟩🟩 | 100%
+**Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | 🟩🟩🟩🟩🟩 | 100%
 **Workspaces** | 🟩🟩🟩🟩🟩 | 100%
 Testing | 🟩⬛⬛⬛⬛ | 25%
