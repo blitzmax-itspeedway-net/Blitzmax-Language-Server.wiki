@@ -43,4 +43,6 @@ Test | State | Notes
 **Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | 🟩🟩🟩🟩🟩 | 100%
 **Workspaces**<br>Workspace scanner<br>Workspace symbols<br>Workspace config<br>Identify "Main" file | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟥<br>⬛⬛⬛⬛⬛ | <br>100%<br>100%<br>🐞<br>0%
 **Module Support**<br>Module scanner<br>Module symbols | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | 🚧 In progress
-Example | 🟩⬛⬛⬛⬛ | 25%
+**Features**<br>Autocomplete<br>Hover<br>Signature Help<br>Go to definition | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | <br><br>Experimental<br><br><br>
+**Diagnostics** | ⬛⬛⬛⬛⬛ |
+**Linting** | ⬛⬛⬛⬛⬛ |
