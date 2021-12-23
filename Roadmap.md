@@ -41,5 +41,6 @@ Test | State | Notes
 Outline Language Server | 🟩🟩🟩🟩🟩 | V0.1, 2021
 **AST**<br>* Lexer<br>* Parser | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛| 90%
 **Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | 🟩🟩🟩🟩🟩 | 100%
-**Workspaces** | 🟩🟩🟩🟩🟩 | 100%
-Testing | 🟩⬛⬛⬛⬛ | 25%
+**Workspaces**<br>Workspace scanner<br>Workspace symbols<br>Workspace config<br>Identify "Main" file | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛<br>⬛⬛⬛⬛⬛ | <br>100%<br>100%<br>🐞<br>0%
+**Module Support**<br>Module scanner<br>Module symbols | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | 🚧 In progress
+Example | 🟩⬛⬛⬛⬛ | 25%
