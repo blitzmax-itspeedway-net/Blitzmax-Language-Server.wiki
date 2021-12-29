@@ -1,3 +1,7 @@
+**29/12/21**
+* Moved function in() from bls.bmx to functions.bmx
+* Created TTaskModuleScan.bmx
+
 **21/12/21**
 * Fixed several bugs
 * **PUSHED V0.3, build 263**
