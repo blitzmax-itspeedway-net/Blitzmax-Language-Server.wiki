@@ -5,15 +5,58 @@ If you want to talk more about the content of the logs, please head over to the 
 ## Currently working on:
 
 * Module scanner
+* BlitzMax Parser (Comparison and Expression bug)
 
 ## Next Target
 
+* BlitzMax Parser
+  - Add IF-THEN :heavy_check_mark:
+    - :question: Need to fix Comparison issue
+  - :lady_beetle: Fix issue with Comparison :construction:
+  - :lady_beetle: Fix issue with Expressions :construction: 
+  - :lady_beetle: Fix FOR-NEXT expression :heavy_multiplication_x:
+    - Add FOR-NEXT locals into symbol table
+  - :lady_beetle: Fix WHILE expression :heavy_multiplication_x:
+  - :lady_beetle: Fix REPEAT-UNTIL expression :heavy_multiplication_x:
+  - Add RETURN :construction:
+    - :question: TESTING REQUIRED
+
 * Module scanner
-  - Extract public symbols/signature
+  - Scan mod folder for valid modules :heavy_check_mark:
+  - Create module cache database :heavy_check_mark:
+  - Parse Modules :heavy_check_mark:
+    - :lady_beetle: Fix condition and expression in Parser :construction:
+  - Extract public symbols/signature :construction: 
     - Function, Method, Type
     - Enum, Struct, Const, Global
-  - Build module cache
-* 
+  - Add symbols to module cache
+  - IMPORT must lookup symbols in module cache
+    - Need workspace configuration working first, otherwise I have no start point
+  - Identify non-included modules from unresolved functions.
+    - Remember framework assistant? - A bit like that I guess 
+    - Need workspace configuration working first, otherwise I have no start point
+
+* Signature help
+  - Enable experimental support
+    - Enable example to check field requirements
+    - expand database to include additional fields
+    - expand symbol table to include signature
+  - Lookup signature in symbol table and module symbol table
+    - Return to client
+
+* Hover Provider
+  - Enable experimental support :heavy_check_mark:
+    - :question: Currently disabled
+    - Enable example to check field requirements :heavy_check_mark:
+  - Lookup definition in symbol table and module symbol table
+    - Return to client
+
+* Code Completion Provider (Autocorrect)
+  - Enable experimental support :heavy_check_mark:
+    - :question: Currently disabled
+    - Enable example to check field requirements :heavy_check_mark:
+  - Identify further requirements
+
 * Workspace configuration :construction:
   * Fix workspace/configuration message :heavy_check_mark:
   * Update Message receiver to cache sent requests and tie them to responses. :heavy_check_mark:
@@ -103,6 +146,13 @@ I intend to progress this once the module scanner and symbol extraction has been
 ## Hover Provider
 
 I intend to progress this once the module scanner and symbol extraction has been completed
+
+## Document Symbol Provider (Outline view / AST Option)
+  - :lady_beetle: Add IF-THEN support
+  - :lady_beetle: Add RETURN support
+  - :lady_beetle: Add PRIVATE support
+  - :lady_beetle: Add PUBLIC support
+  - :lady_beetle: Fix statement / assignment
 
 ## Logging and settings
 * Settings
