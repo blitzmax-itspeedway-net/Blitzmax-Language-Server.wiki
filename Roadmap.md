@@ -2,11 +2,11 @@
 
 Test | State | Notes
 ---- | ----- | -----
-**Outline Language Server** | 🟩🟩🟩🟩🟩 | V0.1, 2021
-**AST**<br>Lexer<br>Parser | <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩⬛| V0.2, Aug 2021
-**Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | 🟩🟩🟩🟩🟩 | V0.3, Oct 2021
-**Workspaces**<br>Workspace scanner<br>Workspace symbols<br>Workspace config **1<br>Identify "Main" file **2| <br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟩<br>🟩🟩🟩🟩🟥<br>Needs **1 | V0.4, Nov 2021<br>100%, Nov 21<br>100%, Nov 21<br>🐞<br><br>
-**Modules**<br>Module scanner<br>Module symbols | <br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | V0.5, Jan 2022<br>🚧 In progress
-**Features**<br>Code Completion<br>Hover<br>Signature Help<br>Go to definition | Needs **2<br>🟩⬛⬛⬛⬛<br>🟩⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛ | <br>Experimental<br>Experimental<br><br><br>
-**Diagnostics**<br>Outline messaging<br>Main file diagnosis<br>- strict/superstrict detection<br>- framework / module support<br>- Import support<br>- Missing import suggestions<br>Missing included files<br>Unknown symbols | <br>🟩🟩🟩🟩🟩<br>⬛⬛⬛⬛⬛<br>Needs **2<br>Needs **2<br>Needs **2<br>Needs **2<br>⬛⬛⬛⬛⬛<br>Needs **2 | Need **2
-**Linting** | ⬛⬛⬛⬛⬛ |
+**Outline Language Server** | :green_square::green_square::green_square::green_square::green_square: | V0.1, 2021
+**AST**<br>Lexer<br>Parser | <br>:green_square::green_square::green_square::green_square::green_square:<br>:green_square::green_square::green_square::green_square::blue_square: | V0.2, Aug 2021
+**Documents**<br>Document Scanner<br>Document Symbols<br>onOpen/onClose<br>onChange | :green_square::green_square::green_square::green_square::green_square: | V0.3, Oct 2021
+**Workspaces**<br>Workspace scanner<br>Workspace symbols<br>Workspace config **1<br>Identify "Main" file **2| <br>:green_square::green_square::green_square::green_square::green_square:<br>:green_square::green_square::green_square::green_square::green_square:<br>:green_square::green_square::green_square::green_square::lady_beetle:<br>:blue_square::blue_square::blue_square::blue_square::blue_square: | <br>V0.4, Nov 2021<br>100%, Nov 21<br>90%, Nov 21<br>Needs Workspace Config<br>
+**Modules**<br>Module scanner<br>Module symbols | <br>:green_square::green_square::green_square::green_square::green_square:<br>:green_square::green_square::blue_square::blue_square::blue_square:| V0.5, Jan 2022<br>🚧 In progress
+**Features**<br>Code Completion<br>Hover Provider<br>Signature Help<br>Go to definition | Needs Module Symbols<br>:green_square::blue_square::blue_square::blue_square::blue_square:<br>:green_square::blue_square::blue_square::blue_square::blue_square:<br>:blue_square::blue_square::blue_square::blue_square::blue_square:<br>:blue_square::blue_square::blue_square::blue_square::blue_square: | <br>Experimental<br>Experimental<br>Experimental<br>tbc
+**Diagnostics**<br>Outline messaging<br>Main file diagnosis<br>Missing included files<br>Unknown symbols | <br>:green_square::green_square::green_square::green_square::green_square:<br>:blue_square::blue_square::blue_square::blue_square::blue_square:<br>:blue_square::blue_square::blue_square::blue_square::blue_square:<br>:blue_square::blue_square::blue_square::blue_square::blue_square: | <br>100%<br>Needs Workspace/Identity<br>tbc<br>Needs Workspace/Identity
+**Linting** | :blue_square::blue_square::blue_square::blue_square::blue_square: | tbc
