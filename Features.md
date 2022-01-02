@@ -42,7 +42,7 @@ Code Completion Provider |  | :warning:<br>-x:compl | :information_source: Exper
 Resolve Provider | | :x: | 
 Hover Provider | | :warning:<br>-x:hover | :information_source: Experimental
 Signature Help | | :warning:<br>-x:sighelp | :information_source: Experimental<br>[VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
-Definition Provider | F12 | :x: | :information_source: Minor Testing Complete
+Definition Provider | F12 | :warning:<br>-x:def | :information_source: Minor Testing Complete
 References Provider | Shift+F12 | :x: | 
 Document Highlight Provider | | :x: |
 [[Document Symbol Provider]]<br>(Outline View)| Ctrl-T | :heavy_check_mark: | Support for enum, function, interface, include, import, method, struct and type
