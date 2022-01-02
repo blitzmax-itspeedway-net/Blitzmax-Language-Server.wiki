@@ -1,4 +1,5 @@
 **2/1/22**
+* Added arguments -x:compl, -x:hover, -x:sighelp
 * Updated TBlitzMaxParser
   - Added TK_IF to SYM_BLOCK_KEYWORDS
   - Added SYM_IF_BODY
