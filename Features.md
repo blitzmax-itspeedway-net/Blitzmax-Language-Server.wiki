@@ -23,8 +23,11 @@
   - :warning: Experimental
 * :x: Add an option to not show the prefix in the outline view. For example a method called "Convert" would not be displayed as "Method Convert()", but simply as "Convert()" - **GWRon**
   - Will make this an option to hide all prefixes :x:
+    - Added argument -o:notype in preparation for this
 * :x: id say "constructor" is better than "method" but "new" alone would also be enough, same with "delete" **FireballStarfish**
   - Will make this an option to hide "Constructor"/"Destructor" prefixes. :x:
+    - Added argument -o:nonew in preparation for this
+    - Added argument -o:nodelete in preparation for this
 
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
