@@ -29,7 +29,9 @@ Settings can also be combined. The above example can also be configured like thi
 | :-: | :-: | --------
 | -o:ast | :heavy_check_mark: | Displays AST instead of Document Symbols in Outline<br>:warning: Some nodes incomplete
 | -o:eol  | :heavy_check_mark: | Displays EOL nodes in the AST (disabled by default)
-| -o:noname | :warning:<br>Experimental | Do not display the node type in Outline.
+| -o:notype | :warning:<br>Experimental | Do not display the node type in Outline.
+| -o:new | :warning:<br>Experimental | How to show constructors in Outline
+| -o:delete | :warning:<br>Experimental | How to show constructors in Outline
 
 **Experimental Features**
 
