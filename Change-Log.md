@@ -1,3 +1,32 @@
+**2/1/22**
+* Updated TBlitzMaxParser
+  - Added TK_IF to SYM_BLOCK_KEYWORDS
+  - Added SYM_IF_BODY
+  - Added TK_RETURN to SYM_FUNCTION_BODY
+  - Added TK_RETURN to SYM_METHOD_BODY
+  - Added support for TK_IF and TK_Return to parsesequence()
+  - Added Parse_If() and Parse_Return()
+  - Added ParseComparison()
+  - Added ParseEquality()
+  - Fixed ParseFactor(),ParseTerm() which were the wrong way around
+  - Added ParsePrimary()
+  - Added ParseUnary()
+  - ParseExpression() is same as ParseEquality(), called that to reduce code
+  - ParseCondition() is same as ParseEquality(), called that to reduce code
+  - Fixed error in ParseTerm()
+* Updated type TAST_IfThen from TASTNode to TASTCompound
+  - Added otherwise field to support Else
+* Created TASTUnary - (Instead of using binary with a single leg)
+* Created TASTGroup - (Instead of using compound which didn't work well)
+* Constant TK_GR_OR_EQUAL renamed to TK_GT_OR_EQUAL
+
+**30/12/21**
+* Created TCacheDB from TWorkspaceCache
+* TWorkspaceCache extends TCacheDB
+* Created TModuleCache extends TCacheDB
+* Added handler to bls for modules
+* Added threaded task to scan modules on launch
+ 
 **29/12/21**
 * Moved function in() from bls.bmx to functions.bmx
 * Created TTaskModuleScan.bmx
