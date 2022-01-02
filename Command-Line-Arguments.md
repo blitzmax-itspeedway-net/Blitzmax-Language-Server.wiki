@@ -39,6 +39,9 @@ Settings can also be combined. The above example can also be configured like thi
 | :-: | :-: | --------
 | -x:diag  | :warning:<br>Experimental | Provides diagnostics information
 | -x:wsym  | :warning:<br>Experimental | Provides workspace symbols
+| -x:hover  | :warning:<br>Experimental | Hover Provider
+| -x:compl  | :warning:<br>Experimental | Code Completion provider
+| -x:sighelp  | :warning:<br>Experimental | Signature Help Provider
 
 **Command line**
 
