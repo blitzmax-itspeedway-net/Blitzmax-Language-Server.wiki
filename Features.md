@@ -36,14 +36,14 @@ Features that are experimental have been listed with the argument that enables t
 Lexer | n/a | :heavy_check_mark: | 
 Parser | n/a | :heavy_check_mark: | :information_source: Some BlitzMax Syntax is not fully supported
 [[Diagnostics]] | n/a | :warning:<br>-x:diag | :information_source: Experimental
-Code Completion Provider |  | :x: | :information_source: Minor Testing Complete
+Code Completion Provider |  | :warning:<br>-x:compl | :information_source: Experimental<br>:information_source: Minor Testing Complete
 Resolve Provider | | :x: | 
-Hovers | | :x: | 
-Signature Help | |  :x: | [VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
+Hover Provider | | :warning:<br>-x:hover | :information_source: Experimental
+Signature Help | | :warning:<br>-x:sighelp | :information_source: Experimental<br>[VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
 Definition Provider | F12 | :x: | :information_source: Minor Testing Complete
 References Provider | Shift+F12 | :x: | 
 Document Highlight Provider | | :x: |
-[[Document Symbol Provider]] | Ctrl-T | :heavy_check_mark: | Support for enum, function, interface, include, import, method, struct and type
+[[Document Symbol Provider]]<br>(Outline View)| Ctrl-T | :heavy_check_mark: | Support for enum, function, interface, include, import, method, struct and type
 [[Workspace Symbol Provider]] | | :warning:<br>-x:wsym | :information_source: Experimental
 Code Action Provider | | :x: |
 Codelens Provider | | :x: |
