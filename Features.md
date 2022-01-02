@@ -26,8 +26,7 @@
     - Added argument -o:notype in preparation for this
 * :x: id say "constructor" is better than "method" but "new" alone would also be enough, same with "delete" **FireballStarfish**
   - Will make this an option to hide "Constructor"/"Destructor" prefixes. :x:
-    - Added argument -o:nonew in preparation for this
-    - Added argument -o:nodelete in preparation for this
+    - Added argument -o:desc in preparation for this
 
 # Features
 https://code.visualstudio.com/api/language-extensions/programmatic-language-features
