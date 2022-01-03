@@ -57,6 +57,18 @@ If you want to talk more about the content of the logs, please head over to the 
     - Enable example to check field requirements :heavy_check_mark:
   - Identify further requirements
 
+* Outline View Options
+  - Add argument to control constructor/destructor display (-o:desc) :heavy_check_mark:
+  - Update TArguments to support numerical values instead of TRUE/FALSE
+    - :notebook: We need to support -o:new=<value>
+  - Update Outline view
+
+    | Detail | -o:notype | -o:descr | Constructor | Destructor |
+    | --- | --- | --- | --- | --- |
+    | Default | n/a | n/a | Method New() | Method Delete() |
+    | No Prefix | -o:notype | n/a | New() | Delete() |
+    | Descriptive | Ignored | -o:desc | Constructor() | Destructor() |
+
 * Workspace configuration :construction:
   * Fix workspace/configuration message :heavy_check_mark:
   * Update Message receiver to cache sent requests and tie them to responses. :heavy_check_mark:
