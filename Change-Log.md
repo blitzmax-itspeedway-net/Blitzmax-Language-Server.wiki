@@ -1,3 +1,16 @@
+**4/1/22**
+* Fixed "name" in TaskSend
+* Sendbuffer updated from String[] to TTask[]
+* Fixed client response type to RESPONSE (Not REQUEST)
+
+**3/1/22**
+* Fixed bug in TBlitzMaxParser.parseSequence()
+  - This prevented single-line IF from returning at EOL.
+* Fixed IF condition statement bug
+* Fixed IF expression bug
+* Added TAST_Return node
+* Implemented RETURN
+
 **2/1/22**
 * Added arguments -x:compl, -x:def, -x:hover, -x:sighelp, -o:desc
 * Updated TBlitzMaxParser
