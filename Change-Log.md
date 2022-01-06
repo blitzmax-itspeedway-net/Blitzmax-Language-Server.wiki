@@ -1,7 +1,22 @@
+**6/1/22**
+* Crash-Bug investigation
+  - Tested it was stable
+  - Disabled GC Counting
+  - Re-enabled new features + functionality
+* Fixed bug in TTaskModuleScan.launch()
+* Added TModuleCache.getModules()
+
+**5/1/22**
+* Crash-Bug investigation
+  * Disabled several new features and functionality to identify source of crashes
+  * Enabled GC Counting
+  * Tracked down bug in BlitzMax Parser
+
 **4/1/22**
 * Fixed "name" in TaskSend
 * Sendbuffer updated from String[] to TTask[]
 * Fixed client response type to RESPONSE (Not REQUEST)
+* :lady_beetle: Instability in Dev version causes memory leak and system crash!
 
 **3/1/22**
 * Fixed bug in TBlitzMaxParser.parseSequence()
