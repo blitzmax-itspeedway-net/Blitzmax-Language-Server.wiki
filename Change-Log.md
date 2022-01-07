@@ -3,6 +3,10 @@
 * Added field TSymbolTable.filepath to hold module file
 * Updated TCacheDB with initialise() method
 * Fixed bug in TCacheDB that might prevent DB from self-upgrading
+* BLS_VERSION added as global
+* Insert BLS_VERSION into cache files so updates can be BLS version specific in future
+* Saved modules and module symbols into module cache
+  - Not currently processing IMPORT & INCLUDE
 
 **6/1/22**
 * Crash-Bug investigation
