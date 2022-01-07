@@ -1,3 +1,9 @@
+**7/1/22**
+* Added field TSymbolTable.filepath to hold module file
+* Added field TSymbolTable.filepath to hold module file
+* Updated TCacheDB with initialise() method
+* Fixed bug in TCacheDB that might prevent DB from self-upgrading
+
 **6/1/22**
 * Crash-Bug investigation
   - Tested it was stable
