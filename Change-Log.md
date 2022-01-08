@@ -1,3 +1,9 @@
+**8/1/22**
+* Created new private project board in Github projects beta
+* Updated .gitignore (message.samples/)
+* Updated README.md
+* Increased version to V0.4
+
 **7/1/22**
 * Added field TSymbolTable.filepath to hold module file
 * Added field TSymbolTable.filepath to hold module file
