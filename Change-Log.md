@@ -1,3 +1,15 @@
+**11/1/22**
+* Fixed URI in cache instead of path
+* Moved module scanner from test into BLS
+* Enabled hover capability (with Experimental flag -x:hover)
+* Added TLanguageServer.on_textDocument_hover()
+* Removed old handler files
+* Created bls_textDocument_hover.bmx
+* Included bls_textDocument_hover.bmx
+
+**9/1/22**
+* Fixed bug in TTaskModuleScan
+
 **8/1/22**
 * Created new private project board in Github projects beta
 * Updated .gitignore (message.samples/)
