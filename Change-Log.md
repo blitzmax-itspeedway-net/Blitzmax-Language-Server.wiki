@@ -6,6 +6,11 @@
 * Removed old handler files
 * Created bls_textDocument_hover.bmx
 * Included bls_textDocument_hover.bmx
+* Split TWorkspaceCache.getSymbols
+  - Created _getSymbols()
+  - Created getSymbols( string )
+  - Created getSymbolsAt( position )
+* Added SymbolKindText:string[]
 
 **9/1/22**
 * Fixed bug in TTaskModuleScan
