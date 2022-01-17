@@ -1,3 +1,6 @@
+**17/1/22**
+* Fixed Hover position so it gets the correct token!
+
 **11/1/22**
 * Fixed URI in cache instead of path
 * Moved module scanner from test into BLS
