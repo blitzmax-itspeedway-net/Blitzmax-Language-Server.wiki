@@ -1,3 +1,9 @@
+**18/1/22**
+* Added signatures:Tlist to TSymbolTable
+* Added signatures:Tlist to TSymbolTableVistor
+* symbols and signatures passed from TSymbolTable to TSymbolTableVistor.run()
+* 
+
 **17/1/22**
 * Fixed Hover position so it gets the correct token!
 
