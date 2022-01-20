@@ -1,7 +1,7 @@
 **20/1/22**
 * Added TSignatureTableRow
 * Added signature visitor call for FUNCTION
-* Created basic signature definition for FUNCTION
+* Created basic signature definition for FUNCTION from AST
 
 **18/1/22**
 * Added signatures:Tlist to TSymbolTable
