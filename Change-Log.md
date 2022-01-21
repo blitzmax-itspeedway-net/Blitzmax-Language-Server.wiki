@@ -1,3 +1,7 @@
+**21/1/22**
+* TAST_Function.def renamed to .arguments
+* Fixed bug parsing function arguments containing function variables
+
 **20/1/22**
 * Added TSignatureTableRow
 * Added signature visitor call for FUNCTION
