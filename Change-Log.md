@@ -1,3 +1,8 @@
+**22/1/22**
+* Finished signature for FUNCTION
+* TAST_Method.def renamed to .arguments
+* Finished signature for METHOD
+
 **21/1/22**
 * TAST_Function.def renamed to .arguments
 * Fixed bug parsing function arguments containing function variables
