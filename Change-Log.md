@@ -1,12 +1,20 @@
+**27/1/22**
+* Bug fixing...
+* Added signature for Function and Method into tables during symbol scan
+
+**26/1/22**
+* Bug fixing...
+
 **25/1/22**
 * Fixed bug in signature creation with methods containing tokens ("new" for example)
-* version.bmk changed so that we have appversion and appbuild (instead of version and build)
+* version.bmk changed so that we have appvermax, appvermin and appbuild (instead of version and build)
 * Removed global BLS_VERSION
 * TCacheDB update() is now based on BLS version/build, not table version
   - TWorkspaceCache.bmx updated to support this change
   - TModuleCache.bmx updated to support this change
 * TCacheDB now includes patch() method for updating between build numbers
 * Added field "definition VARCHAR(255)" to table from V0.4 build 34
+* Added field "description VARCHAR(255)" to table from V0.4 build 34
 
 **22/1/22**
 * Finished signature for FUNCTION
