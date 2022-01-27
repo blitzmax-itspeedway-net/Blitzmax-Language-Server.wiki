@@ -1,6 +1,8 @@
 **27/1/22**
 * Bug fixing...
 * Added signature for Function and Method into tables during symbol scan
+* Enabled Experimental Signature Help Capability -x:sighelp
+* Added outline handler for textDocument/signatureHelp
 
 **26/1/22**
 * Bug fixing...
