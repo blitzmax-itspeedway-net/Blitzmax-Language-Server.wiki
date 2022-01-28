@@ -1,14 +1,14 @@
 ## Feature Requests
 1. :x: Auto-Complete
 (Functions, Methods, Globals, Consts... Locals? and Enums etc).
-2. :x: Signature help
+2. :construction: Signature help :warning: Experimental
 3. :x: Go to definition
 4. :x: Go to references
 5. :x: Workspace-wide rename of a symbol
 6. :heavy_check_mark: Document Symbols
 7. :x: Linting
    1. :information_source: View list of [[Linting Rules]]
-8. :x: Hover
+8. :construction: Hover :warning: Experimental
 9. :x: Find References
 10. :x: Document reformatting 
 11. :x: Code snippets (including custom ones)
@@ -40,8 +40,8 @@ Parser | n/a | :heavy_check_mark: | :information_source: Some BlitzMax Syntax is
 [[Diagnostics]] | n/a | :warning:<br>-x:diag | :information_source: Experimental
 Code Completion Provider |  | :warning:<br>-x:compl | :information_source: Experimental<br>:information_source: Minor Testing Complete
 Resolve Provider | | :x: | 
-Hover Provider | | :warning:<br>-x:hover | :information_source: Experimental
-Signature Help | | :warning:<br>-x:sighelp | :information_source: Experimental<br>[VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
+[[Hover Provider]] | | :warning:<br>-x:hover | :information_source: Experimental
+[[Signature Help]] | | :warning:<br>-x:sighelp | :information_source: Experimental<br>[VScode Walkthrough](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-displaying-signature-help?view=vs-2022)
 Definition Provider | F12 | :warning:<br>-x:def | :information_source: Minor Testing Complete
 References Provider | Shift+F12 | :x: | 
 Document Highlight Provider | | :x: |
