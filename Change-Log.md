@@ -1,3 +1,9 @@
+**28/1/22**
+* Added TLexer.find() into module bmx.lexer
+  - Users MUST update to TLexer version 2.1
+* Basic Signature string working for workspace
+* BUG: Module symbol lookup returns null!
+
 **27/1/22**
 * Bug fixing...
 * Added signature for Function and Method into tables during symbol scan
