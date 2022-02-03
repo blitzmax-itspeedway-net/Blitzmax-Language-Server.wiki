@@ -54,6 +54,10 @@ Notes for additional rules that have not been fully realised or designed:
 - ifexprbrace. Add braces around if expressions
   - If( expression ) then do_that()
 
+- returnexprbrace: Add braces around return expression
+  ENABLED:   Return( True )
+  Disabled:  Return True
+
 - comma-spacing. Add a space before, after (or both) a comma. = NIL, Before, After, BeforeAndAfter
 
 - bracespace. Add spacing inside braces "(" SP EXPRESSION "SP" ")"
