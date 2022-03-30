@@ -1,3 +1,22 @@
+NEXT-TIME:
+* Fix import and Include Missing module name field data
+* Confirm inorder() bug has not been duplicated to other node types.
+* modulecache.add() must support multiple tables to speed it up.
+
+**30/3/22**
+* Hover Provider - Markdown is working for Workspace symbols.
+* Added include, import and module to TSymbolTable filter
+  - Added symtable_MODULE() to TSymbolTable.bmx
+* Fixed bug where Module Scanner did not extract symbols
+* Added todo and completed lists to TTaskModuleScan
+  - Populated todo list instead of parsing
+  - Parse To-do list once scanning is complete
+  - Add to completed when file parsed
+* Created Parser/TASTWalker for easy AST searches.
+  - Fixed bug in TASTCompound.inorder()
+* Module AST search for Import and Include working
+  - BUG: Node name is missing in "include" and "import" nodes.
+
 **28/1/22**
 * Added TLexer.find() into module bmx.lexer
   - Users MUST update to TLexer version 2.1
