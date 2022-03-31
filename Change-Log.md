@@ -1,7 +1,25 @@
 NEXT-TIME:
-* Fix import and Include Missing module name field data
-* Confirm inorder() bug has not been duplicated to other node types.
-* modulecache.add() must support multiple tables to speed it up.
+* Fix Include Missing module name field data
+* Add IMPORT and INCLUDED files to parse list
+  - Only allow .bmx files to be added
+* Module scanner must skip duplicates caused by Import
+
+**31/3/22**
+* Fixed bug in TASTBinary.inorder()
+* Fixed bug in TASTGroup.inorder()
+* Fixed bug in TASTUnary.inorder()
+* Fixed bug in TAST_if.inorder()
+* Updated TASTWalker:
+  - Renamed search() with searchByIDs()
+  - Added searchByID()
+  - Renamed Walker() to WalkByIDs()
+* Added TModuleCache.addModules()
+  - Improved module insert to database speed
+  - SQL adds multiple values instead of one-at-a-time
+* Fixed missing filename in IMPORT node
+  - Updated IMPORT parser to support quoted or unquoted module names
+    - Update TAST_Import fields
+    - Update Parse_Import()
 
 **30/3/22**
 * Hover Provider - Markdown is working for Workspace symbols.
