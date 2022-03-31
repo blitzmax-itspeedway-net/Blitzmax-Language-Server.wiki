@@ -5,7 +5,7 @@ If you want to talk more about the content of the logs, please head over to the 
 ## Currently working on:
 
 * Module scanner
-* BlitzMax Parser (Comparison and Expression bug)
+* BlitzMax Parser (INCLUDE and IMPORT bug)
 
 ## Next Target
 
