@@ -4,6 +4,22 @@ NEXT-TIME:
   - Only allow .bmx files to be added
 * Module scanner must skip duplicates caused by Import
 
+**1/4/22**
+* Added joinPaths() to functions.bmx
+* MODULE SCANNER:
+  - IMPORT "filename.bmx" Fixed
+  - IMPORT mod.modname Fixed
+* PARSER:
+  - Added Parse_Private()
+  - Added Parse_Public()
+  - Added Parse_Extern()
+  - Added support for Private/Public in Types and Module body
+  - Added support for Extern in Program body, module body etc...
+    ( Fixed bug where EXTERN FUNCTION was parsed as blitzmax function )
+  - Added additonal failsafe during parseSequence() and parseArgument()
+  - Fixed constant TK_UNINT to TKUINT
+  - Fixed constant TK_UNLONG to TKULONG
+
 **31/3/22**
 * Fixed bug in TASTBinary.inorder()
 * Fixed bug in TASTGroup.inorder()
