@@ -1,8 +1,23 @@
-NEXT-TIME:
-* Fix Include Missing module name field data
-* Add IMPORT and INCLUDED files to parse list
-  - Only allow .bmx files to be added
-* Module scanner must skip duplicates caused by Import
+**7/4/2022*
+* MODULE SCANNER:
+  - Skips non .bmk files on import statements
+* PARSER:
+  - Demoted "delete" - It is no longer a symbol
+  - Fixed Missing module name field data in INCLUDE
+  - Fixed missing datatypes TK_OBJECT, TK_SIZE_T
+  - Added SYM_TYPETAG
+  - Fixed issue in Parse_Function() and Parse_Method() with Data Type Tags
+      Function Xyz$()
+
+* BUGS IDENTIFIED:
+** Parser cannot deal with compiler directives like this **
+?bmxng
+  Function _loadCallback:Size_T(buffer:Byte Ptr, buflen:Size_T, data:TStream)
+?Not bmxng
+  Function _loadCallback:Int(buffer:Byte Ptr, buflen:Int, data:TStream)
+?
+    Return data.Read(buffer, buflen)
+End Function
 
 **1/4/22**
 * Added joinPaths() to functions.bmx
