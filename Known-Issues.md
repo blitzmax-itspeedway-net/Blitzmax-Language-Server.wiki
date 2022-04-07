@@ -8,8 +8,6 @@
   - AST view is incomplete
 * Workspace Symbols 
   - Experimental feature
-  - FOR LOCAL assignments are not included
-  - Method/Function arguments are not included
 
 **FUNCTIONALITY**
 * Progress Bars do not work.
@@ -23,3 +21,27 @@
   - This is a workaround because the LSP does not yet define a workspace uri in the workspace/symbols request.
     - Logged as an issue but LSP developers see this as a low priority issue. 
 * Shutdown messages are not always send and can cause language server to remain open.
+
+**BUGS**
+
+* PARSER FAILSAFE VIOLATION
+  - "=" sign (Default value) in function/method argument
+  - Byte Ptr as a datatype in function/method argument
+  - Abstract Methods
+  - By reference "var" without datatype
+      Function XYZ( param var )
+  - Array Function arguments
+      Function XYZ( param:String[] )
+
+* PARSER
+  - FOR NEXT does not parse correctly.
+  - Compiler directives like this one cause a FAILSAFE violation
+?bmxng
+  Function _loadCallback:Size_T(buffer:Byte Ptr, buflen:Size_T, data:TStream)
+?Not bmxng
+  Function _loadCallback:Int(buffer:Byte Ptr, buflen:Int, data:TStream)
+?
+    Return data.Read(buffer, buflen)
+End Function
+
+
