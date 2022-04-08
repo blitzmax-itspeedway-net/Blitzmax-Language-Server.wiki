@@ -1,7 +1,7 @@
 **8/4/2022**
 * BLITZMAX LEXER
-  - Added token TK_DIRECTIVE to support BMX compiler directives: ?<directive>
-  - Added token TK_TRANSPILE to support transpiler directives: '#<directive>:
+  - Added token TK_DIRECTIVE to support BMX compiler directives: ?[directive]
+  - Added token TK_TRANSPILE to support transpiler directives: '#[directive]:
 
 **7/4/2022**
 * MODULE SCANNER:
