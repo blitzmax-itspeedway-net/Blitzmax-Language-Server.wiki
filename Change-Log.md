@@ -1,4 +1,9 @@
-**7/4/2022*
+**8/4/2022**
+* BLITZMAX LEXER
+  - Added token TK_DIRECTIVE to support BMX compiler directives: ?<directive>
+  - Added token TK_TRANSPILE to support transpiler directives: '#<directive>:
+
+**7/4/2022**
 * MODULE SCANNER:
   - Skips non .bmk files on import statements
 * PARSER:
@@ -9,15 +14,16 @@
   - Fixed issue in Parse_Function() and Parse_Method() with Data Type Tags
       Function Xyz$()
 
-* BUGS IDENTIFIED:
-** Parser cannot deal with compiler directives like this **
-?bmxng
+*BUGS IDENTIFIED*:
+* ** Parser cannot deal with compiler directives like this **
+```?bmxng
   Function _loadCallback:Size_T(buffer:Byte Ptr, buflen:Size_T, data:TStream)
 ?Not bmxng
   Function _loadCallback:Int(buffer:Byte Ptr, buflen:Int, data:TStream)
 ?
     Return data.Read(buffer, buflen)
 End Function
+```
 
 **1/4/22**
 * Added joinPaths() to functions.bmx
